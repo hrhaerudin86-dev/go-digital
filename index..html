@@ -1,0 +1,1717 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Go Digital — Digital Marketing Service untuk Usaha Se-Indonesia</title>
+  <meta name="description" content="Go Digital membantu berbagai skala usaha di seluruh Indonesia laris di online lewat strategi konten IG & TikTok, manajemen KOL/Influencer, optimasi Food Delivery, dan peningkatan trafik Google Maps terhubung website." />
+
+  <!-- Fontshare: General Sans (Display) -->
+  <link rel="preconnect" href="https://api.fontshare.com" crossorigin />
+  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@500,600,700&display=swap" rel="stylesheet" />
+
+  <!-- Google Fonts: DM Sans (Body) & JetBrains Mono (Code/Metrics) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Konfigurasi Design Tokens (Notion + Genesis + Palet Logo Go Digital) -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"General Sans"', '"DM Sans"', 'system-ui', 'sans-serif'],
+            sans: ['"DM Sans"', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'monospace'],
+          },
+          colors: {
+            hero: {
+              navy: '#071236',
+              mid: '#0A1E5E',
+            },
+            brand: {
+              cyan: '#00A8E8',
+              cyanHover: '#0284C7',
+              navy: '#0A1E5E',
+              navyDeep: '#001489',
+            },
+            canvas: '#FAFAFA',
+            surface: '#FFFFFF',
+            hairline: '#E8E8EC',
+            ink: {
+              primary: '#0A0A0A',
+              secondary: '#6B6B6B',
+              muted: '#9C9C9C',
+            },
+            tint: {
+              sky: '#E0F2FE',
+              mint: '#DCFCE7',
+              peach: '#FFEDD5',
+              lavender: '#EDE9FE',
+              rose: '#FFE4E6',
+              yellow: '#FEF3C7',
+              yellowBold: '#FDE047',
+            },
+            wa: {
+              DEFAULT: '#25D366',
+              dark: '#1EBE5D',
+            },
+          },
+          boxShadow: {
+            'genesis-hover': '0 8px 30px rgba(0, 0, 0, 0.08)',
+            'notion-mockup': '0 24px 48px -8px rgba(7, 18, 54, 0.38)',
+            'cyan-glow': '0 6px 18px rgba(0, 168, 232, 0.35)',
+            'navy-glow': '0 6px 18px rgba(10, 30, 94, 0.25)',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+<body class="font-sans bg-canvas text-ink-primary antialiased selection:bg-brand-cyan/20 selection:text-brand-navy overflow-x-hidden">
+
+  <!-- =========================================================
+       TOAST NOTIFICATION CONTAINER (Pengganti alert() untuk info sosmed)
+       ========================================================= -->
+  <div id="toast-container" aria-live="polite" class="fixed top-20 right-4 z-[60] max-w-xs w-full pointer-events-none flex flex-col gap-2"></div>
+
+  <!-- =========================================================
+       STICKY TOP NAVIGATION (Backdrop Blur ala Genesis, 6 Menu)
+       ========================================================= -->
+  <header id="navbar" class="sticky top-0 z-50 h-16 bg-surface/85 backdrop-blur-md border-b border-hairline">
+    <div class="max-w-7xl mx-auto h-full px-4 sm:px-6 lg:px-8 flex items-center justify-between gap-4">
+      <!-- Logo Inline SVG Go Digital -->
+      <a href="#beranda" class="flex items-center gap-2.5 shrink-0 group" aria-label="Go Digital Beranda">
+        <svg class="w-10 h-8 sm:w-11 sm:h-9 shrink-0 transition-transform duration-200 group-hover:scale-105" viewBox="0 0 120 82" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Go Digital">
+          <!-- Huruf G Cyan Melingkar Dinamis -->
+          <path d="M40 10C21.222 10 6 24.327 6 42C6 59.673 21.222 74 40 74C54.2 74 66.2 65.8 70.8 54H54.2C50.9 58.6 45.8 61.5 40 61.5C28.8 61.5 19.8 52.8 19.8 42C19.8 31.2 28.8 22.5 40 22.5C47.2 22.5 53.5 26.1 57 31.6H72.2C67.4 18.9 54.8 10 40 10Z" fill="#00A8E8"/>
+          <path d="M24 67L29 58" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M33 71L36 61" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M42 73L43 62" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+          <circle cx="40" cy="42" r="7.5" fill="#00A8E8"/>
+          <path d="M40 37H82C86 37 88 47 82 47H40V37Z" fill="#00A8E8"/>
+          <!-- Globe Garis Dinamis Cyan & Navy -->
+          <path d="M84 14C94 14 102.8 19.2 107.8 27C100.5 22.5 91.5 20.5 82 21.5C74 22.4 67.5 24.8 63 27.5C68.2 19.3 75.5 14 84 14Z" fill="#00A8E8"/>
+          <path d="M107.8 27C111.5 32.2 113.5 38.4 113.5 45C113.5 51.8 111.2 58.1 107.2 63.3C108.5 57.5 108.8 51.2 107.5 45C106.2 38.8 103.5 33.2 99.5 28.5C102.5 27.8 105.2 27.3 107.8 27Z" fill="#001489"/>
+          <path d="M61 32C70 28.5 84 26.8 97 29.5C104.5 31 110 34.5 112.5 39.2C105.5 35.5 95.5 34 83.5 35C73.5 35.8 65 38 59.5 40.5C59.8 37.5 60.3 34.6 61 32Z" fill="#00A8E8"/>
+          <path d="M60 47.5C69 44.5 83.5 43.2 97.5 45.8C105 47.2 110.5 50.2 112 54.5C105 51.8 94.5 50.8 82.5 51.8C73 52.6 65.5 54.5 61 56.8C60.2 53.8 59.8 50.7 60 47.5Z" fill="#00A8E8"/>
+          <path d="M65.5 61.5C73 59 84.5 58.5 95.5 60.2C101.2 61.1 105.5 62.8 107.2 64.8C101.5 70.5 93.2 74 84 74C75.5 74 68.5 69.2 65.5 61.5Z" fill="#001489"/>
+          <path d="M68 64.5C76 63.5 88 64.2 97 66.8C93 70.2 88.5 72 83.5 72C77 72 71.5 69 68 64.5Z" fill="#00A8E8"/>
+        </svg>
+        <div class="leading-none">
+          <span class="block font-display text-lg sm:text-xl font-bold tracking-[-0.03em] text-brand-navyDeep">GO DIGITAL</span>
+          <span class="block text-[9px] font-semibold tracking-[0.14em] text-ink-secondary mt-0.5">DIGITAL MARKETING SERVICE</span>
+        </div>
+      </a>
+
+      <!-- Menu Navigasi Desktop (6 Bagian, Tanpa Portofolio) -->
+      <nav class="hidden lg:flex items-center gap-1 text-[14px] font-medium text-ink-secondary" aria-label="Navigasi Utama">
+        <a href="#beranda" class="px-3 py-2 rounded-[8px] hover:bg-canvas hover:text-ink-primary transition-colors">Beranda</a>
+        <a href="#layanan" class="px-3 py-2 rounded-[8px] hover:bg-canvas hover:text-ink-primary transition-colors">Layanan &amp; Paket</a>
+        <a href="#tentang" class="px-3 py-2 rounded-[8px] hover:bg-canvas hover:text-ink-primary transition-colors">Tentang Kami</a>
+        <a href="#testimoni" class="px-3 py-2 rounded-[8px] hover:bg-canvas hover:text-ink-primary transition-colors">Testimoni</a>
+        <a href="#faq" class="px-3 py-2 rounded-[8px] hover:bg-canvas hover:text-ink-primary transition-colors">FAQ</a>
+        <a href="#kontak" class="px-3 py-2 rounded-[8px] hover:bg-canvas hover:text-ink-primary transition-colors">Kontak</a>
+      </nav>
+
+      <!-- Tombol Konsultasi Gratis Rectangular (8px) + Hamburger Mobile -->
+      <div class="flex items-center gap-2">
+        <a href="#" data-wa-cta="default" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center justify-center gap-2 h-10 px-3.5 sm:px-4 rounded-[8px] bg-brand-cyan hover:bg-brand-cyanHover text-white text-[13.5px] sm:text-[14px] font-medium transition-all duration-150 hover:-translate-y-[1px] hover:shadow-cyan-glow">
+          <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12.031 2C6.507 2 2.012 6.495 2.012 12.019c0 1.766.461 3.49 1.337 5.012L2 22l5.093-1.336a9.97 9.97 0 004.938 1.307h.004c5.523 0 10.018-4.496 10.018-10.02C22.053 6.495 17.554 2 12.031 2zm5.838 14.236c-.246.693-1.434 1.325-1.992 1.409-.509.076-1.17.108-1.886-.119-.435-.138-.996-.323-1.716-.634-3.018-1.303-4.99-4.344-5.14-4.544-.151-.2-1.227-1.633-1.227-3.115 0-1.482.776-2.21 1.052-2.512.275-.302.601-.378.802-.378.2 0 .401.002.576.01.185.009.433-.07.677.517.251.603.852 2.083.927 2.234.075.15.125.327.025.527-.1.201-.15.327-.301.503-.151.176-.317.392-.452.527-.15.15-.307.314-.132.615.176.302.78 1.286 1.674 2.084 1.15 1.026 2.12 1.344 2.421 1.495.301.15.477.125.652-.076.176-.201.752-.878.953-1.179.2-.302.401-.251.677-.15.275.1 1.755.828 2.056.979.301.15.502.226.577.351.075.126.075.728-.171 1.421z"/>
+          </svg>
+          <span>Konsultasi Gratis</span>
+        </a>
+
+        <button id="mobile-menu-btn" type="button" aria-label="Buka Menu Navigasi" aria-expanded="false"
+                class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-[8px] border border-hairline bg-surface text-ink-primary hover:bg-canvas transition-colors">
+          <svg id="icon-hamburger" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg id="icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Drawer Navigasi Mobile -->
+    <div id="mobile-menu" class="hidden lg:hidden bg-surface border-b border-hairline shadow-lg">
+      <nav class="px-4 py-3 space-y-1 text-[14px] font-medium text-ink-primary" aria-label="Navigasi Mobile">
+        <a href="#beranda" class="mobile-nav-link block px-3 py-2.5 rounded-[8px] hover:bg-canvas">Beranda</a>
+        <a href="#layanan" class="mobile-nav-link block px-3 py-2.5 rounded-[8px] hover:bg-canvas">Layanan &amp; Paket</a>
+        <a href="#tentang" class="mobile-nav-link block px-3 py-2.5 rounded-[8px] hover:bg-canvas">Tentang Kami</a>
+        <a href="#testimoni" class="mobile-nav-link block px-3 py-2.5 rounded-[8px] hover:bg-canvas">Testimoni</a>
+        <a href="#faq" class="mobile-nav-link block px-3 py-2.5 rounded-[8px] hover:bg-canvas">FAQ</a>
+        <a href="#kontak" class="mobile-nav-link block px-3 py-2.5 rounded-[8px] hover:bg-canvas">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         BAGIAN 1: BERANDA — HERO BAND DEEP NAVY (NOTION STYLE)
+         ========================================================= -->
+    <section id="beranda" class="relative overflow-hidden bg-hero-navy text-white pt-14 sm:pt-20 pb-20 sm:pb-24">
+      <!-- Dekorasi SVG Mesh Wire Tipis -->
+      <svg class="pointer-events-none absolute inset-0 w-full h-full opacity-20" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs>
+          <pattern id="mesh-grid" width="64" height="64" patternUnits="userSpaceOnUse">
+            <path d="M 64 0 L 0 0 0 64" fill="none" stroke="#38BDF8" stroke-width="0.6" stroke-opacity="0.4"/>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#mesh-grid)" />
+      </svg>
+
+      <!-- Titik-titik Pastel Dekoratif ala Notion -->
+      <div class="pointer-events-none absolute top-12 left-[8%] w-3 h-3 rounded-full bg-tint-yellowBold opacity-85"></div>
+      <div class="pointer-events-none absolute top-28 right-[10%] w-3.5 h-3.5 rounded-[4px] rotate-12 bg-brand-cyan opacity-85"></div>
+      <div class="pointer-events-none absolute top-48 left-[13%] w-2.5 h-2.5 rounded-full bg-[#34D399] opacity-75 hidden sm:block"></div>
+      <div class="pointer-events-none absolute top-44 right-[16%] w-3 h-3 rounded-full bg-[#FB7185] opacity-75 hidden sm:block"></div>
+      <div class="pointer-events-none absolute bottom-44 left-[6%] w-4 h-4 rounded-[4px] -rotate-12 bg-[#A78BFA] opacity-65 hidden md:block"></div>
+      <div class="pointer-events-none absolute bottom-52 right-[7%] w-3 h-3 rounded-full bg-[#FB923C] opacity-75 hidden md:block"></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Hero Content Terpusat -->
+        <div class="max-w-3xl mx-auto text-center">
+          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 border border-white/15 text-[13px] font-semibold text-sky-200 mb-6">
+            <span class="w-2 h-2 rounded-full bg-brand-cyan"></span>
+            <span>Partner Digital Marketing Usaha Se-Indonesia</span>
+          </div>
+
+          <h1 class="font-display text-[36px] sm:text-[52px] lg:text-[64px] font-bold leading-[1.06] tracking-[-0.03em] text-white">
+            Bikin Usahamu <span class="text-brand-cyan">Laris di Online</span>, Tidak Hanya di Offline
+          </h1>
+
+          <p class="mt-5 text-[16px] sm:text-[18px] text-slate-300 leading-[1.55] max-w-2xl mx-auto">
+            Go Digital membantu berbagai skala usaha—dari usaha baru hingga perusahaan berkembang—meningkatkan penjualan dan jangkauan lewat konten IG/TikTok, KOL/Influencer, Food Delivery, hingga optimasi Google Maps terhubung website.
+          </p>
+
+          <!-- 2 Tombol Rectangular (rounded-[8px], tinggi 44px) -->
+          <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3">
+            <a href="#" data-wa-cta="default" target="_blank" rel="noopener noreferrer"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 h-11 px-6 rounded-[8px] bg-brand-cyan hover:bg-brand-cyanHover text-white text-[15px] font-medium transition-all duration-150 hover:-translate-y-[1px] hover:shadow-cyan-glow">
+              <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.031 2C6.507 2 2.012 6.495 2.012 12.019c0 1.766.461 3.49 1.337 5.012L2 22l5.093-1.336a9.97 9.97 0 004.938 1.307h.004c5.523 0 10.018-4.496 10.018-10.02C22.053 6.495 17.554 2 12.031 2zm5.838 14.236c-.246.693-1.434 1.325-1.992 1.409-.509.076-1.17.108-1.886-.119-.435-.138-.996-.323-1.716-.634-3.018-1.303-4.99-4.344-5.14-4.544-.151-.2-1.227-1.633-1.227-3.115 0-1.482.776-2.21 1.052-2.512.275-.302.601-.378.802-.378.2 0 .401.002.576.01.185.009.433-.07.677.517.251.603.852 2.083.927 2.234.075.15.125.327.025.527-.1.201-.15.327-.301.503-.151.176-.317.392-.452.527-.15.15-.307.314-.132.615.176.302.78 1.286 1.674 2.084 1.15 1.026 2.12 1.344 2.421 1.495.301.15.477.125.652-.076.176-.201.752-.878.953-1.179.2-.302.401-.251.677-.15.275.1 1.755.828 2.056.979.301.15.502.226.577.351.075.126.075.728-.171 1.421z"/>
+              </svg>
+              <span>Konsultasi Gratis</span>
+            </a>
+            <a href="#layanan"
+               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 h-11 px-6 rounded-[8px] bg-transparent hover:bg-white/10 text-white border border-white/30 text-[15px] font-medium transition-all duration-150 hover:-translate-y-[1px]">
+              <span>Lihat Layanan</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7"/>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- EMBEDDED WORKSPACE MOCKUP CARD (Notion Kanban / Dashboard Pertumbuhan Usaha Se-Indonesia) -->
+        <div class="mt-12 sm:mt-16 max-w-5xl mx-auto">
+          <div class="bg-surface text-ink-primary rounded-[12px] border border-hairline shadow-notion-mockup overflow-hidden">
+            <!-- Top Window Bar -->
+            <div class="flex flex-wrap items-center justify-between gap-2 px-4 sm:px-6 py-3.5 bg-canvas border-b border-hairline">
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-rose-400"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-amber-400"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
+                <span class="ml-2 font-display text-xs sm:text-sm font-semibold text-ink-primary">Go Digital Workspace / Board Kampanye Klien Nasional</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="font-mono text-[11px] px-2.5 py-0.5 rounded-full bg-tint-sky text-brand-navy font-medium">Jakarta • Surabaya • Bandung • Medan</span>
+              </div>
+            </div>
+
+            <!-- Isi Workspace: 4 Kolom Kanban -->
+            <div class="p-4 sm:p-6">
+              <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
+                <!-- Kolom 1: Strategi & Konten -->
+                <div class="bg-canvas rounded-[10px] p-3 border border-hairline">
+                  <div class="flex items-center justify-between mb-2.5">
+                    <span class="text-[11px] font-semibold px-2 py-0.5 rounded-[4px] bg-tint-peach text-orange-800">Konten IG &amp; TikTok</span>
+                    <span class="font-mono text-[11px] text-ink-muted">02</span>
+                  </div>
+                  <div class="space-y-2">
+                    <div class="bg-surface p-2.5 rounded-[8px] border border-hairline text-xs">
+                      <p class="font-semibold text-ink-primary">Reels Launching Cabang Baru</p>
+                      <div class="mt-1.5 flex items-center justify-between">
+                        <span class="text-[11px] px-1.5 py-0.5 rounded-[4px] bg-tint-sky text-brand-navy">Jakarta</span>
+                        <span class="font-mono text-[10px] text-emerald-700 font-semibold">Live</span>
+                      </div>
+                    </div>
+                    <div class="bg-surface p-2.5 rounded-[8px] border border-hairline text-xs">
+                      <p class="font-semibold text-ink-primary">Series Video Edukasi Layanan</p>
+                      <div class="mt-1.5 flex items-center justify-between">
+                        <span class="text-[11px] px-1.5 py-0.5 rounded-[4px] bg-tint-lavender text-purple-800">Bandung</span>
+                        <span class="font-mono text-[10px] text-ink-secondary">Produksi</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Kolom 2: KOL & Food Delivery -->
+                <div class="bg-canvas rounded-[10px] p-3 border border-hairline">
+                  <div class="flex items-center justify-between mb-2.5">
+                    <span class="text-[11px] font-semibold px-2 py-0.5 rounded-[4px] bg-tint-lavender text-purple-800">KOL &amp; Delivery</span>
+                    <span class="font-mono text-[11px] text-ink-muted">02</span>
+                  </div>
+                  <div class="space-y-2">
+                    <div class="bg-surface p-2.5 rounded-[8px] border border-hairline text-xs">
+                      <p class="font-semibold text-ink-primary">Aktivasi 6 Food &amp; Lifestyle KOL</p>
+                      <div class="mt-1.5 flex items-center justify-between">
+                        <span class="text-[11px] px-1.5 py-0.5 rounded-[4px] bg-tint-rose text-rose-800">Surabaya</span>
+                        <span class="font-mono text-[10px] text-emerald-700 font-semibold">Tayang</span>
+                      </div>
+                    </div>
+                    <div class="bg-surface p-2.5 rounded-[8px] border border-hairline text-xs">
+                      <p class="font-semibold text-ink-primary">Optimasi Menu GrabFood &amp; GoFood</p>
+                      <div class="mt-1.5 flex items-center justify-between">
+                        <span class="text-[11px] px-1.5 py-0.5 rounded-[4px] bg-tint-mint text-emerald-800">Medan</span>
+                        <span class="font-mono text-[10px] text-brand-navy font-semibold">+64% Klik</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Kolom 3: Google Maps + Website -->
+                <div class="bg-canvas rounded-[10px] p-3 border border-hairline">
+                  <div class="flex items-center justify-between mb-2.5">
+                    <span class="text-[11px] font-semibold px-2 py-0.5 rounded-[4px] bg-tint-mint text-emerald-800">Maps + Website</span>
+                    <span class="font-mono text-[11px] text-ink-muted">Full</span>
+                  </div>
+                  <div class="space-y-2">
+                    <div class="bg-surface p-2.5 rounded-[8px] border border-hairline text-xs">
+                      <p class="font-semibold text-ink-primary">Optimasi Profil Google Maps</p>
+                      <p class="text-[11px] text-ink-secondary mt-0.5">Terhubung langsung ke halaman landing website.</p>
+                      <span class="inline-block mt-1.5 font-mono text-[10px] px-1.5 py-0.5 rounded-[4px] bg-tint-mint text-emerald-800 font-semibold">+128% Rute &amp; Klik Web</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Kolom 4: Ringkasan Pertumbuhan -->
+                <div class="bg-tint-sky/75 rounded-[10px] p-3 border border-brand-cyan/30 flex flex-col justify-between">
+                  <div>
+                    <div class="flex items-center justify-between mb-1.5">
+                      <span class="text-[11px] font-semibold px-2 py-0.5 rounded-[4px] bg-brand-cyan text-white">Laporan Bulanan</span>
+                      <span class="font-mono text-[11px] font-bold text-emerald-700">+82%</span>
+                    </div>
+                    <p class="text-[11.5px] text-ink-secondary leading-snug">Tren trafik organik &amp; chat prospek masuk:</p>
+                  </div>
+                  <div class="mt-3 pt-2 grid grid-cols-4 gap-2 items-end h-20">
+                    <div class="flex flex-col items-center gap-1 h-full justify-end">
+                      <div class="w-full h-[35%] rounded-t-[4px] bg-brand-navy/25"></div>
+                      <span class="font-mono text-[10px] text-ink-secondary">B1</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-1 h-full justify-end">
+                      <div class="w-full h-[58%] rounded-t-[4px] bg-brand-navy/50"></div>
+                      <span class="font-mono text-[10px] text-ink-secondary">B2</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-1 h-full justify-end">
+                      <div class="w-full h-[78%] rounded-t-[4px] bg-brand-cyan/80"></div>
+                      <span class="font-mono text-[10px] text-ink-secondary">B3</span>
+                    </div>
+                    <div class="flex flex-col items-center gap-1 h-full justify-end">
+                      <div class="w-full h-[100%] rounded-t-[4px] bg-brand-cyan"></div>
+                      <span class="font-mono text-[10px] font-bold text-brand-navy">B4</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN 1B: MASALAH USAHA (3 KARTU PASTEL ALA NOTION)
+         ========================================================= -->
+    <section class="py-16 sm:py-20 bg-canvas">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mx-auto text-center">
+          <span class="inline-block font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-brand-cyan mb-2">Tantangan Bisnis Online</span>
+          <h2 class="font-display text-[28px] sm:text-[36px] font-bold tracking-[-0.03em] text-ink-primary leading-[1.2]">
+            Kenapa Banyak Usaha Sulit Berkembang di Online?
+          </h2>
+          <p class="mt-3 text-[15px] text-ink-secondary">
+            Bukan karena produk atau layanannya kalah bersaing, tapi karena pemasaran digitalnya belum terstruktur dan konsisten.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+          <!-- Kartu Masalah 1: Peach -->
+          <div class="bg-tint-peach rounded-[12px] p-6 sm:p-7 border border-orange-200/80 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+            <div class="w-10 h-10 rounded-[8px] bg-surface border border-orange-200 text-orange-700 flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <h3 class="font-display text-[20px] font-semibold text-ink-primary">Bingung Mulai Jualan Online</h3>
+            <p class="mt-2 text-[14px] text-ink-secondary leading-[1.55]">
+              Usaha baru atau bisnis yang selama ini mengandalkan offline sering bingung menentukan kanal, strategi konten, dan langkah promosi yang tepat.
+            </p>
+          </div>
+
+          <!-- Kartu Masalah 2: Lavender -->
+          <div class="bg-tint-lavender rounded-[12px] p-6 sm:p-7 border border-purple-200/80 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+            <div class="w-10 h-10 rounded-[8px] bg-surface border border-purple-200 text-purple-700 flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+              </svg>
+            </div>
+            <h3 class="font-display text-[20px] font-semibold text-ink-primary">Konten Jarang &amp; Tidak Konsisten</h3>
+            <p class="mt-2 text-[14px] text-ink-secondary leading-[1.55]">
+              Kesibukan operasional membuat akun media sosial sepi postingan sehingga jangkauan menurun dan calon pelanggan ragu untuk membeli.
+            </p>
+          </div>
+
+          <!-- Kartu Masalah 3: Rose -->
+          <div class="bg-tint-rose rounded-[12px] p-6 sm:p-7 border border-rose-200/80 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+            <div class="w-10 h-10 rounded-[8px] bg-surface border border-rose-200 text-rose-700 flex items-center justify-center mb-4">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/>
+              </svg>
+            </div>
+            <h3 class="font-display text-[20px] font-semibold text-ink-primary">Produk Bagus tapi Pembeli Sepi di Online</h3>
+            <p class="mt-2 text-[14px] text-ink-secondary leading-[1.55]">
+              Di lokasi fisik sudah punya pelanggan setia, tetapi di Instagram, TikTok, aplikasi delivery, maupun pencarian Google Maps masih sulit ditemukan.
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-10 text-center">
+          <a href="#" data-wa-cta="default" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2 h-11 px-6 rounded-[8px] bg-brand-navy hover:bg-brand-navyDeep text-white text-[14.5px] font-medium transition-all duration-150 hover:-translate-y-[1px] hover:shadow-navy-glow">
+            <span>Diskusikan Tantangan Usahamu — Konsultasi Gratis</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN 2: SOLUSI / 4 LAYANAN UTAMA (RENDER DINAMIS DARI GO_DIGITAL_CONFIG)
+         ========================================================= -->
+    <section id="layanan" class="py-16 sm:py-20 bg-surface border-y border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mx-auto text-center">
+          <span class="inline-block font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-brand-cyan mb-2">Solusi Go Digital</span>
+          <h2 class="font-display text-[28px] sm:text-[36px] font-bold tracking-[-0.03em] text-ink-primary leading-[1.2]">
+            4 Layanan Utama untuk Dorong Pertumbuhan Usahamu
+          </h2>
+          <p class="mt-3 text-[15px] text-ink-secondary">
+            Setiap layanan dirancang untuk membangun visibilitas, kepercayaan, dan konversi pembeli bagi berbagai skala bisnis di seluruh Indonesia.
+          </p>
+        </div>
+
+        <!-- Grid 4 Layanan: Diisi otomatis dari GO_DIGITAL_CONFIG.SERVICES -->
+        <div id="services-grid" class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5"></div>
+
+        <div class="mt-10 text-center">
+          <a href="#" data-wa-cta="default" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2 h-11 px-6 rounded-[8px] bg-brand-cyan hover:bg-brand-cyanHover text-white text-[14.5px] font-medium transition-all duration-150 hover:-translate-y-[1px] hover:shadow-cyan-glow">
+            <span>Konsultasi Gratis Pilih Layanan</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN 3: PAKET LAYANAN & TABEL PERBANDINGAN (100% TANPA HARGA, DINAMIS)
+         ========================================================= -->
+    <section id="paket" class="py-16 sm:py-24 bg-canvas">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mx-auto text-center">
+          <span class="inline-block font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-brand-cyan mb-2">Paket Layanan</span>
+          <h2 class="font-display text-[28px] sm:text-[38px] font-bold tracking-[-0.03em] text-ink-primary leading-[1.18]">
+            Pilih Paket Pengelolaan Sesuai Kebutuhan Usahamu
+          </h2>
+          <p class="mt-3 text-[15px] text-ink-secondary">
+            Mulai dari uji coba hingga pengelolaan menyeluruh. Klik tombol di paket pilihanmu untuk konsultasi gratis via WhatsApp.
+          </p>
+        </div>
+
+        <!-- 4 Kartu Paket Horizontal (Tanpa Harga): Diisi otomatis dari GO_DIGITAL_CONFIG.PACKAGES -->
+        <div id="packages-grid" class="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch"></div>
+
+        <!-- Catatan Kecil Jelas -->
+        <div class="mt-7 bg-tint-yellow/75 border border-amber-300 rounded-[12px] p-4 sm:p-5 flex items-start gap-3">
+          <span class="w-6 h-6 rounded-[6px] bg-tint-yellowBold text-amber-950 flex items-center justify-center font-mono font-bold text-xs shrink-0 mt-0.5">i</span>
+          <p class="text-[13.5px] sm:text-[14px] text-amber-950 leading-[1.55]">
+            <strong>Catatan:</strong> Layanan mencakup fee jasa pengelolaan. Budget iklan (ads), fee/barter KOL, serta subsidi promo ditanggung oleh klien.
+          </p>
+        </div>
+
+        <!-- Tabel Perbandingan 4 Paket (Responsif, Tanpa Kolom Harga, Dinamis) -->
+        <div class="mt-14">
+          <div class="mb-4 flex flex-col sm:flex-row sm:items-end justify-between gap-2">
+            <div>
+              <h3 class="font-display text-[22px] font-bold text-ink-primary">Perbandingan Fitur 4 Paket</h3>
+              <p class="text-[13px] text-ink-secondary">Geser tabel ke kanan pada layar ponsel untuk melihat seluruh kolom paket.</p>
+            </div>
+            <a href="#" data-wa-cta="default" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 h-10 px-4 rounded-[8px] border border-hairline bg-surface hover:bg-brand-navy hover:text-white hover:border-brand-navy text-ink-primary text-[13.5px] font-medium transition-colors self-start sm:self-auto">
+              <span>Konsultasi Gratis</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+
+          <div class="overflow-x-auto bg-surface rounded-[12px] border border-hairline">
+            <table class="w-full min-w-[680px] text-left border-collapse text-[14px]">
+              <thead>
+                <tr class="bg-canvas border-b border-hairline">
+                  <th class="py-3.5 px-5 font-display font-semibold text-ink-primary w-2/5">Fitur Layanan</th>
+                  <th class="py-3.5 px-4 font-display font-semibold text-center text-ink-primary">Coba-Coba</th>
+                  <th class="py-3.5 px-4 font-display font-semibold text-center text-ink-primary">Starter</th>
+                  <th class="py-3.5 px-4 font-display font-semibold text-center text-brand-navy bg-tint-sky/70">Growth ★</th>
+                  <th class="py-3.5 px-4 font-display font-semibold text-center text-ink-primary">Full</th>
+                </tr>
+              </thead>
+              <!-- Baris perbandingan: Diisi otomatis dari GO_DIGITAL_CONFIG.COMPARISON_ROWS -->
+              <tbody id="comparison-tbody" class="divide-y divide-hairline"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN 4: KENAPA GO DIGITAL (4 KARTU KEUNGGULAN)
+         ========================================================= -->
+    <section class="py-16 sm:py-20 bg-surface border-t border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mx-auto text-center">
+          <span class="inline-block font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-brand-cyan mb-2">Kenapa Go Digital</span>
+          <h2 class="font-display text-[28px] sm:text-[36px] font-bold tracking-[-0.03em] text-ink-primary leading-[1.2]">
+            Fokus Jalankan Usahamu, Biar Tim Kami yang Urus Pemasaran Onlinenya
+          </h2>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+          <div class="bg-canvas rounded-[12px] p-6 border border-hairline transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+            <div class="w-9 h-9 rounded-[8px] bg-tint-sky text-brand-navy font-bold flex items-center justify-center mb-4">✓</div>
+            <h3 class="font-display text-[17px] font-bold text-ink-primary">Transparan Sejak Awal</h3>
+            <p class="mt-1.5 text-[14px] text-ink-secondary leading-[1.55]">Semua ruang lingkup kerja dan kebutuhan biaya dijelaskan jujur saat sesi konsultasi.</p>
+          </div>
+
+          <div class="bg-canvas rounded-[12px] p-6 border border-hairline transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+            <div class="w-9 h-9 rounded-[8px] bg-tint-mint text-emerald-800 font-bold flex items-center justify-center mb-4">✓</div>
+            <h3 class="font-display text-[17px] font-bold text-ink-primary">Fokus Pertumbuhan Usaha</h3>
+            <p class="mt-1.5 text-[14px] text-ink-secondary leading-[1.55]">Siap mendampingi usaha baru hingga perusahaan berkembang di berbagai kota di Indonesia.</p>
+          </div>
+
+          <div class="bg-canvas rounded-[12px] p-6 border border-hairline transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+            <div class="w-9 h-9 rounded-[8px] bg-tint-lavender text-purple-800 font-bold flex items-center justify-center mb-4">✓</div>
+            <h3 class="font-display text-[17px] font-bold text-ink-primary">Laporan Bulanan Terukur</h3>
+            <p class="mt-1.5 text-[14px] text-ink-secondary leading-[1.55]">Perkembangan konten, jangkauan, dan trafik disajikan ringkas serta mudah dipahami.</p>
+          </div>
+
+          <div class="bg-canvas rounded-[12px] p-6 border border-hairline transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+            <div class="w-9 h-9 rounded-[8px] bg-tint-peach text-orange-800 font-bold flex items-center justify-center mb-4">✓</div>
+            <h3 class="font-display text-[17px] font-bold text-ink-primary">Konsultasi Gratis</h3>
+            <p class="mt-1.5 text-[14px] text-ink-secondary leading-[1.55]">Diskusikan target dan kendala usahamu terlebih dahulu tanpa komitmen apa pun.</p>
+          </div>
+        </div>
+
+        <div class="mt-10 text-center">
+          <a href="#" data-wa-cta="default" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2 h-11 px-6 rounded-[8px] bg-brand-cyan hover:bg-brand-cyanHover text-white text-[14.5px] font-medium transition-all duration-150 hover:-translate-y-[1px] hover:shadow-cyan-glow">
+            <span>Mulai Konsultasi Gratis</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN 5: TENTANG KAMI (DESKRIPSI + VISI MISI + 5 LANGKAH KERJA)
+         ========================================================= -->
+    <section id="tentang" class="py-16 sm:py-24 bg-surface border-y border-hairline">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Deskripsi Go Digital -->
+        <div class="max-w-3xl mx-auto text-center">
+          <span class="inline-block font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-brand-cyan mb-2">Tentang Kami</span>
+          <h2 class="font-display text-[28px] sm:text-[38px] font-bold tracking-[-0.03em] text-ink-primary leading-[1.18]">
+            Mitra Pemasaran Digital Strategis untuk Pertumbuhan Usahamu
+          </h2>
+          <p class="mt-4 text-[15.5px] text-ink-secondary leading-[1.65]">
+            <strong>Go Digital</strong> hadir sebagai partner pemasaran digital yang membantu berbagai skala usaha di seluruh Indonesia—mulai dari usaha baru yang sedang membangun fondasi, bisnis jasa &amp; kuliner, hingga perusahaan berkembang yang ingin memperluas pasar online. Kami menggabungkan kreativitas konten, kolaborasi kreator, optimasi kanal penjualan, dan pencarian lokal agar merekmu makin mudah ditemukan, dipercaya, dan dipilih calon pelanggan.
+          </p>
+        </div>
+
+        <!-- 2 Kartu Visi & Misi Berdampingan (Tint Pastel Halus) -->
+        <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+          <!-- Kartu Visi -->
+          <div class="bg-tint-sky/70 rounded-[12px] p-7 sm:p-8 border border-sky-200 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+            <span class="inline-block font-mono text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-surface text-brand-navy border border-sky-200 mb-4">
+              Visi Kami
+            </span>
+            <h3 class="font-display text-[22px] sm:text-[24px] font-bold text-ink-primary leading-[1.25]">
+              Menjadi Partner Pertumbuhan Digital Terpercaya bagi Setiap Usaha di Indonesia
+            </h3>
+            <p class="mt-3 text-[14.5px] text-ink-secondary leading-[1.65]">
+              Kami membayangkan masa depan di mana setiap usaha—baik yang baru merintis maupun yang sedang berekspansi—memiliki daya saing kuat di ekosistem digital, mudah ditemukan pelanggan di mana saja, dan bertumbuh secara berkelanjutan tidak hanya di offline, tetapi juga di online.
+            </p>
+          </div>
+
+          <!-- Kartu Misi -->
+          <div class="bg-tint-mint/70 rounded-[12px] p-7 sm:p-8 border border-emerald-200 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+            <span class="inline-block font-mono text-[11px] font-semibold uppercase tracking-wider px-2.5 py-1 rounded-full bg-surface text-emerald-800 border border-emerald-200 mb-4">
+              Misi Kami
+            </span>
+            <h3 class="font-display text-[22px] sm:text-[24px] font-bold text-ink-primary leading-[1.25]">
+              Eksekusi Rapi, Strategi Terukur, dan Dampak Nyata
+            </h3>
+            <ul class="mt-4 space-y-2.5 text-[14.5px] text-ink-secondary leading-[1.55]">
+              <li class="flex items-start gap-2.5">
+                <span class="text-emerald-700 font-bold mt-0.5">✓</span>
+                <span>Menghadirkan strategi konten kreatif yang konsisten di Instagram &amp; TikTok untuk membangun kepercayaan pasar.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-emerald-700 font-bold mt-0.5">✓</span>
+                <span>Memperluas jangkauan usaha melalui manajemen KOL/Influencer, optimasi Food Delivery, dan integrasi Google Maps terhubung website.</span>
+              </li>
+              <li class="flex items-start gap-2.5">
+                <span class="text-emerald-700 font-bold mt-0.5">✓</span>
+                <span>Menjaga transparansi kerja dengan laporan bulanan berbasis data yang mudah dipahami pemilik usaha.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <!-- 5 Langkah Cara Kerja -->
+        <div class="mt-16 pt-14 border-t border-hairline">
+          <div class="max-w-2xl mx-auto text-center">
+            <span class="inline-block font-mono text-[11px] font-semibold uppercase tracking-[0.12em] text-brand-cyan mb-2">Alur Kolaborasi</span>
+            <h3 class="font-display text-[26px] sm:text-[32px] font-bold tracking-[-0.03em] text-ink-primary">
+              5 Langkah Cara Kerja Bersama Go Digital
+            </h3>
+          </div>
+
+          <div class="mt-10 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+            <div class="bg-canvas rounded-[12px] p-5 border border-hairline transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-[6px] bg-brand-navy text-white font-mono font-semibold text-xs mb-3">01</span>
+              <h4 class="font-display font-bold text-[16px] text-ink-primary">Konsultasi Gratis</h4>
+              <p class="text-[13.5px] text-ink-secondary mt-1.5 leading-[1.5]">Diskusikan kondisi usaha, target pasar, dan kendala pemasaran online Anda via WhatsApp.</p>
+            </div>
+            <div class="bg-canvas rounded-[12px] p-5 border border-hairline transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-[6px] bg-brand-navy text-white font-mono font-semibold text-xs mb-3">02</span>
+              <h4 class="font-display font-bold text-[16px] text-ink-primary">Pemetaan Strategi &amp; Paket</h4>
+              <p class="text-[13.5px] text-ink-secondary mt-1.5 leading-[1.5]">Kami rekomendasikan kanal prioritas dan paket pengelolaan yang paling sesuai skala bisnis Anda.</p>
+            </div>
+            <div class="bg-canvas rounded-[12px] p-5 border border-hairline transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-[6px] bg-brand-navy text-white font-mono font-semibold text-xs mb-3">03</span>
+              <h4 class="font-display font-bold text-[16px] text-ink-primary">Kalender Konten &amp; Persiapan</h4>
+              <p class="text-[13.5px] text-ink-secondary mt-1.5 leading-[1.5]">Penyusunan jadwal tayang, konsep visual, brief KOL, serta audit akun &amp; Google Maps.</p>
+            </div>
+            <div class="bg-canvas rounded-[12px] p-5 border border-hairline transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-[6px] bg-brand-cyan text-white font-mono font-semibold text-xs mb-3">04</span>
+              <h4 class="font-display font-bold text-[16px] text-ink-primary">Produksi &amp; Optimasi</h4>
+              <p class="text-[13.5px] text-ink-secondary mt-1.5 leading-[1.5]">Konten diproduksi, direvisi sesuai masukan, lalu dipublikasikan dan dioptimasi secara konsisten.</p>
+            </div>
+            <div class="bg-canvas rounded-[12px] p-5 border border-hairline sm:col-span-2 lg:col-span-1 transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+              <span class="inline-flex items-center justify-center w-8 h-8 rounded-[6px] bg-brand-cyan text-white font-mono font-semibold text-xs mb-3">05</span>
+              <h4 class="font-display font-bold text-[16px] text-ink-primary">Laporan Bulanan &amp; Evaluasi</h4>
+              <p class="text-[13.5px] text-ink-secondary mt-1.5 leading-[1.5]">Laporan performa lengkap beserta rencana peningkatan strategi untuk bulan berikutnya.</p>
+            </div>
+          </div>
+
+          <div class="mt-10 text-center">
+            <a href="#" data-wa-cta="default" target="_blank" rel="noopener noreferrer"
+               class="inline-flex items-center justify-center gap-2 h-11 px-6 rounded-[8px] bg-brand-navy hover:bg-brand-navyDeep text-white text-[14.5px] font-medium transition-all duration-150 hover:-translate-y-[1px] hover:shadow-navy-glow">
+              <span>Mulai Langkah Pertama — Konsultasi Gratis</span>
+              <span aria-hidden="true">→</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN 6: TESTIMONI (6 DATA ILUSTRASI / REKAYASA SE-INDONESIA)
+            Dipercaya Berbagai Jenis Usaha di Seluruh Indonesia
+          </h2>
+          <p class="mt-3 text-[15px] text-ink-secondary">
+            Mulai dari perusahaan rintisan, klinik, properti, hingga bisnis kuliner dan fashion yang bertumbuh bersama Go Digital.
+          </p>
+        </div>
+
+        <div class="mt-10 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <!-- Testimoni 1: Jakarta (Perusahaan Baru / Jasa Digital & B2B) -->
+          <article class="bg-surface rounded-[12px] p-6 border border-hairline flex flex-col justify-between transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+            <div>
+              <div class="text-amber-400 text-sm tracking-widest mb-3" aria-label="5 dari 5 bintang">★★★★★</div>
+              <p class="text-[14px] text-ink-primary leading-[1.6]">
+                “Sebagai perusahaan baru, tantangan terbesar kami adalah membangun kredibilitas online dari nol. Tim Go Digital menata konten IG dan TikTok kami dengan rapi sehingga prospek yang masuk lewat WhatsApp makin rutin tiap minggu.”
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-hairline flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-tint-sky text-brand-navy font-display font-bold text-sm flex items-center justify-center shrink-0">RP</div>
+              <div>
+                <p class="font-semibold text-[14px] text-ink-primary">Rendra Pratama</p>
+                <p class="text-[12px] text-ink-secondary">Founder, NUSA Logistik Express • Jakarta</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimoni 2: Surabaya (Klinik Kecantikan & Kesehatan — Google Maps + Web) -->
+          <article class="bg-surface rounded-[12px] p-6 border border-hairline flex flex-col justify-between transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+            <div>
+              <div class="text-amber-400 text-sm tracking-widest mb-3" aria-label="5 dari 5 bintang">★★★★★</div>
+              <p class="text-[14px] text-ink-primary leading-[1.6]">
+                “Kami ambil Paket Full dan hasilnya terasa banget di pencarian lokal. Trafik Google Maps yang terhubung ke website reservasi naik signifikan, pasien baru yang datang dari hasil pencarian Google makin banyak.”
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-hairline flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-tint-mint text-emerald-800 font-display font-bold text-sm flex items-center justify-center shrink-0">CL</div>
+              <div>
+                <p class="font-semibold text-[14px] text-ink-primary">dr. Clarissa Larasati</p>
+                <p class="text-[12px] text-ink-secondary">Klinik Estetika AuraCare • Surabaya</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimoni 3: Bandung (Brand Fashion) -->
+          <article class="bg-surface rounded-[12px] p-6 border border-hairline flex flex-col justify-between transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+            <div>
+              <div class="text-amber-400 text-sm tracking-widest mb-3" aria-label="5 dari 5 bintang">★★★★★</div>
+              <p class="text-[14px] text-ink-primary leading-[1.6]">
+                “Koordinasi KOL dan produksi konten katalog kami jadi jauh lebih terarah. Tidak ada lagi jadwal posting yang bolong, dan tiap akhir bulan selalu dapat evaluasi jelas konten mana yang paling menghasilkan penjualan.”
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-hairline flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-tint-lavender text-purple-800 font-display font-bold text-sm flex items-center justify-center shrink-0">NA</div>
+              <div>
+                <p class="font-semibold text-[14px] text-ink-primary">Nadya Azzahra</p>
+                <p class="text-[12px] text-ink-secondary">Owner, Selaras Apparel • Bandung</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimoni 4: Medan (Bisnis Kuliner & Food Delivery) -->
+          <article class="bg-surface rounded-[12px] p-6 border border-hairline flex flex-col justify-between transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+            <div>
+              <div class="text-amber-400 text-sm tracking-widest mb-3" aria-label="5 dari 5 bintang">★★★★★</div>
+              <p class="text-[14px] text-ink-primary leading-[1.6]">
+                “Meskipun jarak kami di Medan, koordinasi online berjalan mulus. Setelah menu ShopeeFood dan GrabFood kami dioptimasi plus konten TikTok rutin tayang, orderan harian naik stabil tanpa harus perang harga.”
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-hairline flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-tint-peach text-orange-800 font-display font-bold text-sm flex items-center justify-center shrink-0">FH</div>
+              <div>
+                <p class="font-semibold text-[14px] text-ink-primary">Faisal Harahap</p>
+                <p class="text-[12px] text-ink-secondary">Manajer, Dapur Rempah Deli • Medan</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimoni 5: Makassar (Interior & Properti — Google Maps + Konten) -->
+          <article class="bg-surface rounded-[12px] p-6 border border-hairline flex flex-col justify-between transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+            <div>
+              <div class="text-amber-400 text-sm tracking-widest mb-3" aria-label="5 dari 5 bintang">★★★★★</div>
+              <p class="text-[14px] text-ink-primary leading-[1.6]">
+                “Di bisnis jasa interior, kepercayaan calon klien itu nomor satu. Kombinasi konten proyek di Reels dan profil Google Maps yang tersambung ke website membuat banyak pemilik rumah langsung klik minta survei.”
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-hairline flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-tint-rose text-rose-800 font-display font-bold text-sm flex items-center justify-center shrink-0">AW</div>
+              <div>
+                <p class="font-semibold text-[14px] text-ink-primary">Arif Wijaya</p>
+                <p class="text-[12px] text-ink-secondary">Direktur, RuangKarya Interior • Makassar</p>
+              </div>
+            </div>
+          </article>
+
+          <!-- Testimoni 6: Yogyakarta (Bengkel & Layanan Otomotif) -->
+          <article class="bg-surface rounded-[12px] p-6 border border-hairline flex flex-col justify-between transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover">
+            <div>
+              <div class="text-amber-400 text-sm tracking-widest mb-3" aria-label="5 dari 5 bintang">★★★★★</div>
+              <p class="text-[14px] text-ink-primary leading-[1.6]">
+                “Awalnya kami cuma mengandalkan pelanggan lama yang lewat depan bengkel. Setelah dibantu Go Digital, banyak pemilik mobil baru menemukan kami dari Google Maps dan video edukasi servis di TikTok.”
+              </p>
+            </div>
+            <div class="mt-5 pt-4 border-t border-hairline flex items-center gap-3">
+              <div class="w-10 h-10 rounded-full bg-tint-yellow text-amber-900 font-display font-bold text-sm flex items-center justify-center shrink-0">BS</div>
+              <div>
+                <p class="font-semibold text-[14px] text-ink-primary">Bagas Setiawan</p>
+                <p class="text-[12px] text-ink-secondary">Owner, Autopro Detailing &amp; Service • Yogyakarta</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="mt-10 text-center">
+          <a href="#" data-wa-cta="default" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2 h-11 px-6 rounded-[8px] bg-brand-cyan hover:bg-brand-cyanHover text-white text-[14.5px] font-medium transition-all duration-150 hover:-translate-y-[1px] hover:shadow-cyan-glow">
+            <span>Ingin Usahamu Selanjutnya? Konsultasi Gratis</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN 7: FAQ (7 PERTANYAAN ACCORDION INTERAKTIF)
+        </div>
+
+        <div class="mt-10 bg-surface rounded-[12px] border border-hairline divide-y divide-hairline overflow-hidden" id="faq-accordion">
+          <!-- FAQ 1 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-5 text-left font-display font-semibold text-[16px] text-ink-primary hover:bg-canvas transition-colors" aria-expanded="false">
+              <span>1. Berapa lama hasilnya mulai terlihat?</span>
+              <span class="faq-icon w-7 h-7 rounded-[6px] bg-canvas border border-hairline text-ink-primary flex items-center justify-center shrink-0 text-sm">+</span>
+            </button>
+            <div class="faq-content hidden px-5 pb-5 text-[14px] text-ink-secondary leading-[1.6]">
+              Kerapihan profil, konsistensi publikasi, serta peningkatan jangkauan dan interaksi biasanya mulai terlihat pada bulan pertama. Untuk pertumbuhan prospek dan penjualan yang lebih stabil, umumnya optimal di bulan ke-2 hingga ke-3 seiring meningkatnya kepercayaan calon pembeli.
+            </div>
+          </div>
+
+          <!-- FAQ 2 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-5 text-left font-display font-semibold text-[16px] text-ink-primary hover:bg-canvas transition-colors" aria-expanded="false">
+              <span>2. Bagaimana soal biaya atau harga paketnya?</span>
+              <span class="faq-icon w-7 h-7 rounded-[6px] bg-canvas border border-hairline text-ink-primary flex items-center justify-center shrink-0 text-sm">+</span>
+            </button>
+            <div class="faq-content hidden px-5 pb-5 text-[14px] text-ink-secondary leading-[1.6]">
+              Konsultasi gratis terlebih dahulu, biaya menyesuaikan kebutuhan dan skala usaha setelah sesi konsultasi. Dengan cara ini Anda mendapatkan rekomendasi paket yang paling efektif tanpa membayar fitur yang belum dibutuhkan.
+            </div>
+          </div>
+
+          <!-- FAQ 3 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-5 text-left font-display font-semibold text-[16px] text-ink-primary hover:bg-canvas transition-colors" aria-expanded="false">
+              <span>3. Apakah biaya jasa sudah termasuk budget iklan atau KOL?</span>
+              <span class="faq-icon w-7 h-7 rounded-[6px] bg-canvas border border-hairline text-ink-primary flex items-center justify-center shrink-0 text-sm">+</span>
+            </button>
+            <div class="faq-content hidden px-5 pb-5 text-[14px] text-ink-secondary leading-[1.6]">
+              <strong>Belum.</strong> Biaya yang disepakati hanya mencakup fee jasa pengelolaan saja; budget iklan (ads), fee/barter KOL, serta subsidi promo aplikasi ditanggung oleh klien.
+            </div>
+          </div>
+
+          <!-- FAQ 4 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-5 text-left font-display font-semibold text-[16px] text-ink-primary hover:bg-canvas transition-colors" aria-expanded="false">
+              <span>4. Apakah Go Digital melayani usaha di luar Jawa Barat / seluruh Indonesia?</span>
+              <span class="faq-icon w-7 h-7 rounded-[6px] bg-canvas border border-hairline text-ink-primary flex items-center justify-center shrink-0 text-sm">+</span>
+            </button>
+            <div class="faq-content hidden px-5 pb-5 text-[14px] text-ink-secondary leading-[1.6]">
+              Ya, kami melayani berbagai jenis usaha dan perusahaan di seluruh Indonesia secara online dengan alur koordinasi yang rapi, mulai dari sesi onboarding, pengiriman materi, kalender konten, hingga laporan bulanan.
+            </div>
+          </div>
+
+          <!-- FAQ 5 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-5 text-left font-display font-semibold text-[16px] text-ink-primary hover:bg-canvas transition-colors" aria-expanded="false">
+              <span>5. Apa keunggulan fitur Peningkatan Trafik Google Maps Terhubung Website di Paket Full?</span>
+              <span class="faq-icon w-7 h-7 rounded-[6px] bg-canvas border border-hairline text-ink-primary flex items-center justify-center shrink-0 text-sm">+</span>
+            </button>
+            <div class="faq-content hidden px-5 pb-5 text-[14px] text-ink-secondary leading-[1.6]">
+              Fitur ini mengoptimalkan profil Google Business usahamu agar muncul lebih menonjol saat calon pelanggan mencari produk atau jasa di Google Maps, lalu menghubungkannya langsung ke website usahamu. Hasilnya, trafik pencarian lokal lebih mudah terkonversi menjadi kunjungan lokasi, klik website, maupun chat WhatsApp.
+            </div>
+          </div>
+
+          <!-- FAQ 6 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-5 text-left font-display font-semibold text-[16px] text-ink-primary hover:bg-canvas transition-colors" aria-expanded="false">
+              <span>6. Bagaimana jika usaha saya masih baru dan belum punya akun IG/TikTok?</span>
+              <span class="faq-icon w-7 h-7 rounded-[6px] bg-canvas border border-hairline text-ink-primary flex items-center justify-center shrink-0 text-sm">+</span>
+            </button>
+            <div class="faq-content hidden px-5 pb-5 text-[14px] text-ink-secondary leading-[1.6]">
+              Tidak masalah sama sekali. Tim Go Digital akan membantu menyiapkan akun bisnis Instagram dan TikTok Anda dari nol—mulai dari penulisan bio, highlight, tautan kontak, hingga arah visual agar langsung terlihat profesional.
+            </div>
+          </div>
+
+          <!-- FAQ 7 -->
+          <div class="faq-item">
+            <button type="button" class="faq-trigger w-full flex items-center justify-between gap-4 p-5 text-left font-display font-semibold text-[16px] text-ink-primary hover:bg-canvas transition-colors" aria-expanded="false">
+              <span>7. Apakah bisa berhenti atau upgrade paket kapan saja?</span>
+              <span class="faq-icon w-7 h-7 rounded-[6px] bg-canvas border border-hairline text-ink-primary flex items-center justify-center shrink-0 text-sm">+</span>
+            </button>
+            <div class="faq-content hidden px-5 pb-5 text-[14px] text-ink-secondary leading-[1.6]">
+              Bisa. Kerja sama bersifat fleksibel per bulan tanpa kontrak jangka panjang yang mengikat. Anda bebas melakukan upgrade paket ketika usaha makin berkembang, atau berhenti sebelum periode bulan berikutnya berjalan.
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 text-center">
+          <a href="#" data-wa-cta="default" target="_blank" rel="noopener noreferrer"
+             class="inline-flex items-center justify-center gap-2 h-11 px-6 rounded-[8px] border border-hairline bg-canvas hover:bg-brand-navy hover:text-white hover:border-brand-navy text-ink-primary text-[14.5px] font-medium transition-all duration-150">
+            <span>Masih Ada Pertanyaan? Konsultasi Gratis</span>
+            <span aria-hidden="true">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN 8: BANNER CTA AKHIR (BOLD YELLOW #FEF3C7 ALA NOTION)
+         ========================================================= -->
+    <section class="py-12 sm:py-16 bg-canvas">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="bg-tint-yellow border border-amber-300 text-ink-primary rounded-[12px] p-8 sm:p-12 text-center relative overflow-hidden">
+          <div class="pointer-events-none absolute top-6 left-8 w-3 h-3 rounded-full bg-brand-cyan opacity-80"></div>
+          <div class="pointer-events-none absolute bottom-8 right-10 w-3.5 h-3.5 rounded-[4px] rotate-12 bg-brand-navy opacity-75"></div>
+          <div class="relative z-10 max-w-2xl mx-auto">
+            <span class="inline-block px-3 py-1 rounded-full bg-tint-yellowBold text-amber-950 text-[12px] font-bold mb-4">
+              Mulai Tanpa Komitmen
+            </span>
+            <h2 class="font-display text-[26px] sm:text-[38px] font-bold tracking-[-0.03em] leading-[1.15] text-ink-primary">
+              Siap Bikin Usahamu Makin Laris di Online?
+            </h2>
+            <p class="mt-3 text-[15px] text-amber-950/80 max-w-xl mx-auto">
+              Ceritakan target dan kondisi usahamu sekarang—tim Go Digital siap membantu memetakan strategi pemasaran online yang paling tepat.
+            </p>
+            <div class="mt-7">
+              <a href="#" data-wa-cta="default" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center justify-center gap-2.5 h-11 px-7 rounded-[8px] bg-brand-navy hover:bg-brand-navyDeep text-white text-[15px] font-medium transition-all duration-150 hover:-translate-y-[1px] hover:shadow-navy-glow">
+                <svg class="w-4 h-4 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12.031 2C6.507 2 2.012 6.495 2.012 12.019c0 1.766.461 3.49 1.337 5.012L2 22l5.093-1.336a9.97 9.97 0 004.938 1.307h.004c5.523 0 10.018-4.496 10.018-10.02C22.053 6.495 17.554 2 12.031 2zm5.838 14.236c-.246.693-1.434 1.325-1.992 1.409-.509.076-1.17.108-1.886-.119-.435-.138-.996-.323-1.716-.634-3.018-1.303-4.99-4.344-5.14-4.544-.151-.2-1.227-1.633-1.227-3.115 0-1.482.776-2.21 1.052-2.512.275-.302.601-.378.802-.378.2 0 .401.002.576.01.185.009.433-.07.677.517.251.603.852 2.083.927 2.234.075.15.125.327.025.527-.1.201-.15.327-.301.503-.151.176-.317.392-.452.527-.15.15-.307.314-.132.615.176.302.78 1.286 1.674 2.084 1.15 1.026 2.12 1.344 2.421 1.495.301.15.477.125.652-.076.176-.201.752-.878.953-1.179.2-.302.401-.251.677-.15.275.1 1.755.828 2.056.979.301.15.502.226.577.351.075.126.075.728-.171 1.421z"/>
+                </svg>
+                <span>Konsultasi Gratis</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         BAGIAN 9: KONTAK (KOLOM KIRI: FORM PENDAFTARAN, KOLOM KANAN: INFO RESMI)
+          <p class="mt-2.5 text-[15px] text-ink-secondary">
+            Daftarkan usahamu untuk sesi konsultasi gratis atau hubungi kanal resmi kami di bawah ini.
+          </p>
+        </div>
+
+        <div class="mt-12 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+          <!-- Kolom Kiri: Form "Gratis Untuk Pendaftaran" -->
+          <div class="lg:col-span-7 bg-surface rounded-[12px] p-6 sm:p-7 border border-hairline">
+            <h3 class="font-display text-[22px] font-bold text-ink-primary">Gratis Untuk Pendaftaran</h3>
+            <p class="text-[13.5px] text-ink-secondary mt-1">
+              Lengkapi data singkat di bawah ini, lalu klik tombol kirim untuk langsung terhubung ke WhatsApp Go Digital dengan pesan terformat otomatis.
+            </p>
+
+            <!-- Feedback Validasi Inline -->
+            <div id="form-feedback" class="hidden mt-4 rounded-[8px] px-4 py-3 text-[13.5px] font-medium" role="status" aria-live="polite"></div>
+
+            <form id="contact-form" class="mt-5 space-y-4" novalidate>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="input-nama" class="block text-[13px] font-medium text-ink-primary mb-1.5">Nama Lengkap <span class="text-rose-500">*</span></label>
+                  <input type="text" id="input-nama" required placeholder="Contoh: Rendra Pratama"
+                         class="w-full h-11 px-3.5 rounded-[6px] border border-hairline bg-surface text-[14px] text-ink-primary placeholder:text-ink-muted focus:border-brand-cyan focus:ring-2 focus:ring-brand-cyan/20 outline-none transition-all" />
+                </div>
+                <div>
+                  <label for="input-wa" class="block text-[13px] font-medium text-ink-primary mb-1.5">Nomor WhatsApp <span class="text-rose-500">*</span></label>
+                  <input type="tel" id="input-wa" required placeholder="Contoh: 081234567890"
+                         class="w-full h-11 px-3.5 rounded-[6px] border border-hairline bg-surface text-[14px] text-ink-primary placeholder:text-ink-muted focus:border-brand-cyan focus:ring-2 focus:ring-brand-cyan/20 outline-none transition-all" />
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="input-usaha" class="block text-[13px] font-medium text-ink-primary mb-1.5">Jenis Usaha <span class="text-rose-500">*</span></label>
+                  <input type="text" id="input-usaha" required placeholder="Contoh: Klinik / Kuliner / Jasa / Brand"
+                         class="w-full h-11 px-3.5 rounded-[6px] border border-hairline bg-surface text-[14px] text-ink-primary placeholder:text-ink-muted focus:border-brand-cyan focus:ring-2 focus:ring-brand-cyan/20 outline-none transition-all" />
+                </div>
+                <div>
+                  <label for="input-lokasi" class="block text-[13px] font-medium text-ink-primary mb-1.5">Lokasi / Kota <span class="text-rose-500">*</span></label>
+                  <input type="text" id="input-lokasi" required placeholder="Contoh: Jakarta / Surabaya / Bandung"
+                         class="w-full h-11 px-3.5 rounded-[6px] border border-hairline bg-surface text-[14px] text-ink-primary placeholder:text-ink-muted focus:border-brand-cyan focus:ring-2 focus:ring-brand-cyan/20 outline-none transition-all" />
+                </div>
+              </div>
+
+              <div>
+                <label for="input-paket" class="block text-[13px] font-medium text-ink-primary mb-1.5">Paket yang Diminati</label>
+                <select id="input-paket"
+                        class="w-full h-11 px-3.5 rounded-[6px] border border-hairline bg-surface text-[14px] text-ink-primary focus:border-brand-cyan focus:ring-2 focus:ring-brand-cyan/20 outline-none transition-all">
+                  <option value="Belum Tahu / Konsultasi Dulu" selected>Belum Tahu / Konsultasi Dulu</option>
+                  <option value="Paket Coba-Coba">Paket Coba-Coba</option>
+                  <option value="Paket Starter">Paket Starter</option>
+                  <option value="Paket Growth">Paket Growth</option>
+                  <option value="Paket Full">Paket Full</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="input-catatan" class="block text-[13px] font-medium text-ink-primary mb-1.5">Catatan Singkat <span class="text-ink-muted font-normal">(opsional)</span></label>
+                <textarea id="input-catatan" rows="3" placeholder="Ceritakan singkat target atau kendala pemasaran online usahamu saat ini..."
+                          class="w-full px-3.5 py-2.5 rounded-[6px] border border-hairline bg-surface text-[14px] text-ink-primary placeholder:text-ink-muted focus:border-brand-cyan focus:ring-2 focus:ring-brand-cyan/20 outline-none transition-all resize-y"></textarea>
+              </div>
+
+              <button type="submit"
+                      class="w-full inline-flex items-center justify-center gap-2 h-11 px-6 rounded-[8px] bg-brand-cyan hover:bg-brand-cyanHover text-white text-[15px] font-medium transition-all duration-150 hover:-translate-y-[1px] hover:shadow-cyan-glow">
+                <span>Kirim &amp; Daftar via WhatsApp</span>
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"/>
+                </svg>
+              </button>
+            </form>
+          </div>
+
+          <!-- Kolom Kanan: Info Kontak Resmi -->
+          <div class="lg:col-span-5 bg-surface rounded-[12px] p-6 sm:p-7 border border-hairline space-y-5">
+            <h3 class="font-display text-[20px] font-bold text-ink-primary">Info Kontak Resmi</h3>
+
+            <!-- WhatsApp -->
+            <a id="contact-wa-link" href="https://wa.me/62895802267755" data-wa-cta="default" target="_blank" rel="noopener noreferrer"
+               class="flex items-center gap-3.5 p-4 rounded-[10px] bg-tint-mint border border-emerald-200 hover:border-emerald-400 transition-colors">
+              <div class="w-10 h-10 rounded-[8px] bg-wa text-white flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M12.031 2C6.507 2 2.012 6.495 2.012 12.019c0 1.766.461 3.49 1.337 5.012L2 22l5.093-1.336a9.97 9.97 0 004.938 1.307h.004c5.523 0 10.018-4.496 10.018-10.02C22.053 6.495 17.554 2 12.031 2zm5.838 14.236c-.246.693-1.434 1.325-1.992 1.409-.509.076-1.17.108-1.886-.119-.435-.138-.996-.323-1.716-.634-3.018-1.303-4.99-4.344-5.14-4.544-.151-.2-1.227-1.633-1.227-3.115 0-1.482.776-2.21 1.052-2.512.275-.302.601-.378.802-.378.2 0 .401.002.576.01.185.009.433-.07.677.517.251.603.852 2.083.927 2.234.075.15.125.327.025.527-.1.201-.15.327-.301.503-.151.176-.317.392-.452.527-.15.15-.307.314-.132.615.176.302.78 1.286 1.674 2.084 1.15 1.026 2.12 1.344 2.421 1.495.301.15.477.125.652-.076.176-.201.752-.878.953-1.179.2-.302.401-.251.677-.15.275.1 1.755.828 2.056.979.301.15.502.226.577.351.075.126.075.728-.171 1.421z"/>
+                </svg>
+              </div>
+              <div>
+                <p class="text-xs font-medium text-emerald-900">WhatsApp Bisnis (Klik untuk Chat)</p>
+                <p id="display-wa" class="font-display font-bold text-[17px] text-ink-primary">0895802267755</p>
+              </div>
+            </a>
+
+            <!-- Email Aktif -->
+            <a id="contact-email-link" href="mailto:adrgodigital@gmail.com"
+               class="flex items-center gap-3.5 p-3.5 rounded-[10px] bg-tint-sky/70 border border-sky-200 hover:border-brand-cyan transition-colors">
+              <div class="w-10 h-10 rounded-[8px] bg-brand-navy text-white flex items-center justify-center shrink-0">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                </svg>
+              </div>
+              <div class="min-w-0">
+                <p class="text-xs font-medium text-brand-navy">Email Resmi</p>
+                <p id="display-email" class="font-medium text-[14.5px] text-ink-primary truncate">adrgodigital@gmail.com</p>
+              </div>
+            </a>
+
+            <!-- Alamat & Jam Operasional -->
+            <div class="space-y-3.5 text-[14px] pt-1">
+              <div class="flex items-start gap-3">
+                <span class="text-brand-cyan font-bold mt-0.5">●</span>
+                <div>
+                  <p class="font-mono text-[11px] font-semibold text-ink-muted uppercase tracking-wider">Alamat</p>
+                  <p id="display-address" class="font-medium text-ink-primary mt-0.5 leading-[1.5]">
+                    Jln Raya Desa Panyingkiran, Lapangan Andespa, Kec. Purwadadi, Kab. Subang
+                  </p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="text-brand-cyan font-bold mt-0.5">●</span>
+                <div>
+                  <p class="font-mono text-[11px] font-semibold text-ink-muted uppercase tracking-wider">Jam Operasional</p>
+                  <p id="display-hours" class="font-medium text-ink-primary mt-0.5">Senin–Jumat, 09:00 – 15:00 WIB</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Sosial Media (Otomatis "Segera Hadir" dari GO_DIGITAL_CONFIG) -->
+            <div class="pt-4 border-t border-hairline space-y-2.5">
+              <p class="font-mono text-[11px] font-semibold text-ink-muted uppercase tracking-wider">Media Sosial</p>
+
+              <a id="social-instagram" href="#kontak"
+                 class="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-[8px] border border-hairline bg-canvas hover:border-brand-cyan transition-colors text-[13.5px]">
+                <span class="font-medium text-ink-primary">Instagram</span>
+                <span id="social-instagram-label" class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-surface border border-hairline text-ink-secondary">Segera Hadir</span>
+              </a>
+
+              <a id="social-tiktok" href="#kontak"
+                 class="flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-[8px] border border-hairline bg-canvas hover:border-brand-cyan transition-colors text-[13.5px]">
+                <span class="font-medium text-ink-primary">TikTok</span>
+                <span id="social-tiktok-label" class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-surface border border-hairline text-ink-secondary">Segera Hadir</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       FOOTER MULTI-KOLOM BERSIH (TANPA PORTOFOLIO)
+       ========================================================= -->
+  <footer class="bg-surface border-t border-hairline pt-14 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-10 border-b border-hairline">
+        <!-- Kolom 1: Brand & Deskripsi -->
+        <div>
+          <a href="#beranda" class="inline-flex items-center gap-2.5" aria-label="Go Digital Footer">
+            <svg class="w-10 h-8 shrink-0" viewBox="0 0 120 82" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Logo Go Digital">
+              <path d="M40 10C21.222 10 6 24.327 6 42C6 59.673 21.222 74 40 74C54.2 74 66.2 65.8 70.8 54H54.2C50.9 58.6 45.8 61.5 40 61.5C28.8 61.5 19.8 52.8 19.8 42C19.8 31.2 28.8 22.5 40 22.5C47.2 22.5 53.5 26.1 57 31.6H72.2C67.4 18.9 54.8 10 40 10Z" fill="#00A8E8"/>
+              <circle cx="40" cy="42" r="7.5" fill="#00A8E8"/>
+              <path d="M40 37H82C86 37 88 47 82 47H40V37Z" fill="#00A8E8"/>
+              <path d="M84 14C94 14 102.8 19.2 107.8 27C100.5 22.5 91.5 20.5 82 21.5C74 22.4 67.5 24.8 63 27.5C68.2 19.3 75.5 14 84 14Z" fill="#00A8E8"/>
+              <path d="M107.8 27C111.5 32.2 113.5 38.4 113.5 45C113.5 51.8 111.2 58.1 107.2 63.3C108.5 57.5 108.8 51.2 107.5 45C106.2 38.8 103.5 33.2 99.5 28.5C102.5 27.8 105.2 27.3 107.8 27Z" fill="#001489"/>
+              <path d="M61 32C70 28.5 84 26.8 97 29.5C104.5 31 110 34.5 112.5 39.2C105.5 35.5 95.5 34 83.5 35C73.5 35.8 65 38 59.5 40.5C59.8 37.5 60.3 34.6 61 32Z" fill="#00A8E8"/>
+              <path d="M60 47.5C69 44.5 83.5 43.2 97.5 45.8C105 47.2 110.5 50.2 112 54.5C105 51.8 94.5 50.8 82.5 51.8C73 52.6 65.5 54.5 61 56.8C60.2 53.8 59.8 50.7 60 47.5Z" fill="#00A8E8"/>
+              <path d="M65.5 61.5C73 59 84.5 58.5 95.5 60.2C101.2 61.1 105.5 62.8 107.2 64.8C101.5 70.5 93.2 74 84 74C75.5 74 68.5 69.2 65.5 61.5Z" fill="#001489"/>
+            </svg>
+            <div class="leading-none">
+              <span class="block font-display text-lg font-bold tracking-[-0.03em] text-brand-navyDeep">GO DIGITAL</span>
+              <span class="block text-[9px] font-semibold tracking-[0.14em] text-ink-secondary mt-0.5">DIGITAL MARKETING SERVICE</span>
+            </div>
+          </a>
+          <p class="mt-4 text-[13.5px] text-ink-secondary leading-[1.6]">
+            Partner pemasaran digital bagi berbagai skala usaha di seluruh Indonesia—membantu usahamu laris di online lewat konten, KOL, Food Delivery, dan Google Maps terhubung website.
+          </p>
+        </div>
+
+        <!-- Kolom 2: Navigasi Cepat (Tanpa Portofolio) -->
+        <div>
+          <h4 class="font-display text-[13px] font-bold uppercase tracking-wider text-ink-primary mb-3.5">Navigasi Cepat</h4>
+          <ul class="space-y-2 text-[14px] text-ink-secondary">
+            <li><a href="#beranda" class="hover:text-brand-cyan transition-colors">Beranda</a></li>
+            <li><a href="#layanan" class="hover:text-brand-cyan transition-colors">Layanan</a></li>
+            <li><a href="#paket" class="hover:text-brand-cyan transition-colors">Paket</a></li>
+            <li><a href="#tentang" class="hover:text-brand-cyan transition-colors">Tentang Kami</a></li>
+            <li><a href="#testimoni" class="hover:text-brand-cyan transition-colors">Testimoni</a></li>
+            <li><a href="#faq" class="hover:text-brand-cyan transition-colors">FAQ</a></li>
+            <li><a href="#kontak" class="hover:text-brand-cyan transition-colors">Kontak</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolom 3: Layanan -->
+        <div>
+          <h4 class="font-display text-[13px] font-bold uppercase tracking-wider text-ink-primary mb-3.5">Layanan</h4>
+          <ul class="space-y-2 text-[14px] text-ink-secondary">
+            <li><a href="#layanan" class="hover:text-brand-cyan transition-colors">Konten IG &amp; TikTok</a></li>
+            <li><a href="#layanan" class="hover:text-brand-cyan transition-colors">Manajemen KOL / Influencer</a></li>
+            <li><a href="#layanan" class="hover:text-brand-cyan transition-colors">Optimasi Food Delivery</a></li>
+            <li><a href="#layanan" class="hover:text-brand-cyan transition-colors">Trafik Google Maps + Website</a></li>
+          </ul>
+        </div>
+
+        <!-- Kolom 4: Kontak & Jam Operasional -->
+        <div>
+          <h4 class="font-display text-[13px] font-bold uppercase tracking-wider text-ink-primary mb-3.5">Kontak &amp; Operasional</h4>
+          <ul class="space-y-2 text-[13.5px] text-ink-secondary leading-[1.5]">
+            <li id="footer-address">Jln Raya Desa Panyingkiran, Lapangan Andespa, Kec. Purwadadi, Kab. Subang</li>
+            <li id="footer-hours">Senin–Jumat, 09:00 – 15:00 WIB</li>
+            <li>
+              <a id="footer-email" href="mailto:adrgodigital@gmail.com" class="hover:text-brand-cyan transition-colors">adrgodigital@gmail.com</a>
+            </li>
+            <li>
+              <a href="#" data-wa-cta="default" target="_blank" rel="noopener noreferrer" class="font-semibold text-brand-navy hover:text-brand-cyan transition-colors">
+                WA: <span id="footer-wa">0895802267755</span> →
+              </a>
+            </li>
+            <li class="pt-2">
+              <a href="#" data-wa-cta="default" target="_blank" rel="noopener noreferrer"
+                 class="inline-flex items-center justify-center h-9 px-4 rounded-[8px] bg-brand-cyan hover:bg-brand-cyanHover text-white text-[13px] font-medium transition-colors">
+                Konsultasi Gratis
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-[13px] text-ink-muted">
+        <p>© 2026 Go Digital — Digital Marketing Service. Seluruh hak cipta dilindungi.</p>
+        <p>Melayani Berbagai Skala Usaha di Seluruh Indonesia</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       FLOATING WHATSAPP BUTTON (POJOK KANAN BAWAH, RECTANGULAR 8px)
+       ========================================================= -->
+  <a href="#" data-wa-cta="default" target="_blank" rel="noopener noreferrer"
+     aria-label="Konsultasi WhatsApp Go Digital"
+     class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50 inline-flex items-center gap-2 h-11 px-4 rounded-[8px] bg-wa hover:bg-wa-dark text-white text-[14px] font-semibold shadow-lg transition-all duration-150 hover:-translate-y-[1px]">
+    <svg class="w-5 h-5 fill-current shrink-0" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.031 2C6.507 2 2.012 6.495 2.012 12.019c0 1.766.461 3.49 1.337 5.012L2 22l5.093-1.336a9.97 9.97 0 004.938 1.307h.004c5.523 0 10.018-4.496 10.018-10.02C22.053 6.495 17.554 2 12.031 2zm5.838 14.236c-.246.693-1.434 1.325-1.992 1.409-.509.076-1.17.108-1.886-.119-.435-.138-.996-.323-1.716-.634-3.018-1.303-4.99-4.344-5.14-4.544-.151-.2-1.227-1.633-1.227-3.115 0-1.482.776-2.21 1.052-2.512.275-.302.601-.378.802-.378.2 0 .401.002.576.01.185.009.433-.07.677.517.251.603.852 2.083.927 2.234.075.15.125.327.025.527-.1.201-.15.327-.301.503-.151.176-.317.392-.452.527-.15.15-.307.314-.132.615.176.302.78 1.286 1.674 2.084 1.15 1.026 2.12 1.344 2.421 1.495.301.15.477.125.652-.076.176-.201.752-.878.953-1.179.2-.302.401-.251.677-.15.275.1 1.755.828 2.056.979.301.15.502.226.577.351.075.126.075.728-.171 1.421z"/>
+    </svg>
+    <span>Konsultasi WA</span>
+  </a>
+
+  <!-- =========================================================
+       JAVASCRIPT KONFIGURASI TERPUSAT (US-01) & INTERAKSI
+       ========================================================= -->
+  <script>
+    /**
+     * KONFIGURASI UTAMA GO DIGITAL (SINGLE SOURCE OF TRUTH — US-01)
+     * Seluruh data bisnis, 4 layanan, 4 paket (tanpa harga), dan tabel perbandingan
+     * dikelola di satu objek ini agar mudah diperbarui tanpa mengedit HTML manual.
+     */
+    const GO_DIGITAL_CONFIG = {
+      BRAND_NAME: "Go Digital",
+      WA_NUMBER: "62895802267755",
+      WA_DISPLAY: "0895802267755",
+      EMAIL: "adrgodigital@gmail.com",
+      ADDRESS: "Jln Raya Desa Panyingkiran, Lapangan Andespa, Kec. Purwadadi, Kab. Subang",
+      OPERATING_HOURS: "Senin–Jumat, 09:00 – 15:00 WIB",
+      IG_URL: "",
+      TIKTOK_URL: "",
+      SHEET_ENDPOINT: "",
+
+      SERVICES: [
+        {
+          id: "konten-ig-tiktok",
+          title: "Konten IG & TikTok",
+          badge: "01 • SOCIAL MEDIA",
+          tintClass: "bg-tint-sky/60 border-sky-200",
+          badgeClass: "bg-surface text-brand-navy border border-sky-200",
+          summary: "Strategi konten, produksi foto/video pendek, copywriting, dan jadwal publikasi rutin yang konsisten.",
+          bullets: [
+            "Riset ide & skrip sesuai target audiens",
+            "Produksi Reels, TikTok, dan Feed rapi",
+            "Jadwal tayang konsisten & evaluasi bulanan",
+          ],
+          waLabel: "Layanan Konten IG & TikTok",
+        },
+        {
+          id: "manajemen-kol",
+          title: "Manajemen KOL / Influencer",
+          badge: "02 • INFLUENCER",
+          tintClass: "bg-tint-peach/70 border-orange-200",
+          badgeClass: "bg-surface text-orange-800 border border-orange-200",
+          summary: "Kurasi kreator sesuai target pasar, negosiasi, penyusunan brief kampanye, dan evaluasi performa.",
+          bullets: [
+            "Seleksi kreator relevan di berbagai kota",
+            "Brief terarah agar pesan produk tersampaikan",
+            "Koordinasi jadwal tayang & rekap hasil",
+          ],
+          waLabel: "Layanan Manajemen KOL / Influencer",
+        },
+        {
+          id: "optimasi-food-delivery",
+          title: "Optimasi Food Delivery",
+          badge: "03 • FOOD DELIVERY",
+          tintClass: "bg-tint-mint/70 border-emerald-200",
+          badgeClass: "bg-surface text-emerald-800 border border-emerald-200",
+          summary: "Penataan katalog ShopeeFood, GrabFood, dan GoFood, foto menu, deskripsi, serta strategi promo.",
+          bullets: [
+            "Penataan kategori & paket bundling menarik",
+            "Deskripsi menu persuasif untuk naikkan klik",
+            "Rekomendasi strategi promo & jam ramai",
+          ],
+          waLabel: "Layanan Optimasi Food Delivery",
+        },
+        {
+          id: "google-maps-website",
+          title: "Trafik Google Maps + Website",
+          badge: "04 • EKSLUSIF PAKET FULL",
+          tintClass: "bg-tint-lavender/75 border-purple-200",
+          badgeClass: "bg-surface text-purple-800 border border-purple-200",
+          summary: "Optimasi Google Business Profile yang terhubung langsung ke website untuk mendatangkan pencari aktif & kunjungan rute.",
+          bullets: [
+            "Optimasi profil & kata kunci pencarian lokal",
+            "Integrasi tautan langsung ke website usaha",
+            "Dorong kunjungan rute & chat calon pelanggan",
+          ],
+          waLabel: "Layanan Trafik Google Maps + Website (Paket Full)",
+        },
+      ],
+
+      PACKAGES: [
+        {
+          id: "coba-coba",
+          name: "Coba-Coba",
+          badge: "Trial 1 Bulan",
+          featured: false,
+          summary: "Trial 1 bulan layanan standar untuk merasakan ritme kerja Go Digital pada usahamu.",
+          features: [
+            "Konten rutin 2x seminggu",
+            "1 platform (Instagram atau TikTok)",
+            "1x revisi per konten",
+            "Laporan performa akhir trial",
+          ],
+          cadence: "2x / minggu",
+          platforms: "1 Platform (IG / TikTok)",
+          revision: "1x per konten",
+          reporting: "Laporan akhir trial",
+        },
+        {
+          id: "starter",
+          name: "Starter",
+          badge: "Bulanan Dasar",
+          featured: false,
+          summary: "Pengelolaan rutin bulanan dasar agar akun usahamu tetap aktif, rapi, dan konsisten.",
+          features: [
+            "Konten rutin 2–3x seminggu",
+            "1 platform utama (IG atau TikTok)",
+            "Kalender konten bulanan",
+            "1x revisi per konten",
+            "Laporan performa bulanan",
+          ],
+          cadence: "2–3x / minggu",
+          platforms: "1 Platform Utama",
+          revision: "1x per konten",
+          reporting: "Laporan bulanan",
+        },
+        {
+          id: "growth",
+          name: "Growth",
+          badge: "Paling Diminati",
+          featured: true,
+          summary: "Paket utama untuk percepatan jangkauan, konten intensif, dan optimasi kanal penjualan.",
+          features: [
+            "Konten rutin 4–5x seminggu",
+            "Instagram + TikTok sekaligus",
+            "Optimasi Food Delivery dasar",
+            "Copywriting & riset tren pasar",
+            "2x revisi per konten",
+            "Laporan & sesi evaluasi bulanan",
+          ],
+          cadence: "4–5x / minggu",
+          platforms: "Instagram + TikTok",
+          revision: "2x per konten",
+          reporting: "Laporan + evaluasi bulanan",
+        },
+        {
+          id: "full",
+          name: "Full",
+          badge: "Terlengkap",
+          featured: false,
+          isFull: true,
+          summary: "Pengelolaan menyeluruh termasuk manajemen KOL/Influencer, food delivery penuh, serta peningkatan trafik Google Maps terhubung website.",
+          features: [
+            "Konten intensif hampir setiap hari",
+            "IG + TikTok + Food Delivery penuh",
+            "Manajemen & koordinasi KOL",
+            "Peningkatan Trafik Google Maps Terhubung Website",
+            "3x revisi per konten",
+            "Laporan mendalam & strategi bulanan",
+          ],
+          highlightFeature: "Peningkatan Trafik Google Maps Terhubung Website",
+          cadence: "Hampir setiap hari",
+          platforms: "IG + TikTok + Delivery + Maps/Web",
+          revision: "3x per konten",
+          reporting: "Laporan mendalam & strategi",
+        },
+      ],
+
+      COMPARISON_ROWS: [
+        { feature: "Ritme Publikasi Konten", values: ["2x / minggu", "2–3x / minggu", "4–5x / minggu", "Hampir Setiap Hari"] },
+        { feature: "Platform Dikelola", values: ["1 Platform", "1 Platform", "✓ IG + TikTok", "✓ IG + TikTok"] },
+        { feature: "Kalender Konten", values: ["—", "✓", "✓", "✓"] },
+        { feature: "Optimasi Food Delivery", values: ["—", "—", "✓ Dasar", "✓ Penuh"] },
+        { feature: "Manajemen KOL / Influencer", values: ["—", "—", "—", "✓"] },
+        { feature: "Peningkatan Trafik Google Maps Terhubung Website", values: ["—", "—", "—", "✓"], highlight: true },
+        { feature: "Batas Revisi", values: ["1x", "1x", "2x", "3x"] },
+        { feature: "Laporan Evaluasi Bulanan", values: ["✓ Akhir Trial", "✓", "✓ + Evaluasi", "✓ Mendalam"] },
+      ],
+    };
+
+    /**
+     * Membuat URL WhatsApp otomatis dengan format standar Nama / Usaha / Lokasi
+     * membaca nomor dari satu tempat: GO_DIGITAL_CONFIG.WA_NUMBER
+     * @param {string} [packageName]
+     * @returns {string}
+     */
+    function buildWaUrl(packageName = "") {
+      let message = "Halo Go Digital, saya mau konsultasi gratis.\nNama: \nUsaha: \nLokasi: ";
+      if (packageName) {
+        message += `\nPaket diminati: ${packageName}`;
+      }
+      return `https://wa.me/${GO_DIGITAL_CONFIG.WA_NUMBER}?text=${encodeURIComponent(message)}`;
+    }
+
+    /**
+     * Render 4 Kartu Layanan dari GO_DIGITAL_CONFIG.SERVICES menggunakan DOM aman
+     */
+    function renderServices() {
+      const grid = document.getElementById("services-grid");
+      if (!grid) return;
+      grid.textContent = "";
+
+      GO_DIGITAL_CONFIG.SERVICES.forEach((service) => {
+        const card = document.createElement("article");
+        card.className = `flex flex-col justify-between rounded-[12px] p-6 border transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover ${service.tintClass}`;
+        card.setAttribute("data-service-id", service.id);
+
+        const topWrap = document.createElement("div");
+
+        const badge = document.createElement("span");
+        badge.className = `inline-block font-mono text-[11px] font-semibold px-2.5 py-1 rounded-[4px] mb-4 ${service.badgeClass}`;
+        badge.textContent = service.badge;
+
+        const title = document.createElement("h3");
+        title.className = "font-display text-[19px] font-bold text-ink-primary leading-snug";
+        title.textContent = service.title;
+
+        const summary = document.createElement("p");
+        summary.className = "mt-2 text-[14px] text-ink-secondary leading-[1.55]";
+        summary.textContent = service.summary;
+
+        const list = document.createElement("ul");
+        list.className = "mt-4 space-y-1.5 text-[13px] text-ink-primary";
+        service.bullets.forEach((item) => {
+          const li = document.createElement("li");
+          li.className = "flex items-start gap-2";
+          const check = document.createElement("span");
+          check.className = "text-brand-navy font-bold";
+          check.textContent = "✓";
+          const txt = document.createElement("span");
+          txt.textContent = item;
+          li.append(check, txt);
+          list.appendChild(li);
+        });
+
+        topWrap.append(badge, title, summary, list);
+
+        const ctaWrap = document.createElement("div");
+        ctaWrap.className = "mt-6 pt-3 border-t border-black/5";
+
+        const cta = document.createElement("a");
+        cta.href = buildWaUrl(service.waLabel);
+        cta.target = "_blank";
+        cta.rel = "noopener noreferrer";
+        cta.className = "inline-flex items-center gap-1.5 text-[13.5px] font-semibold text-brand-navy hover:text-brand-cyan transition-colors";
+        cta.textContent = "Konsultasi Gratis →";
+
+        ctaWrap.appendChild(cta);
+        card.append(topWrap, ctaWrap);
+        grid.appendChild(card);
+      });
+    }
+
+    /**
+     * Render 4 Kartu Paket (Tanpa Harga) dari GO_DIGITAL_CONFIG.PACKAGES menggunakan DOM aman
+     */
+    function renderPackages() {
+      const grid = document.getElementById("packages-grid");
+      if (!grid) return;
+      grid.textContent = "";
+
+      GO_DIGITAL_CONFIG.PACKAGES.forEach((pkg) => {
+        const card = document.createElement("article");
+        card.setAttribute("data-package-id", pkg.id);
+        card.className = pkg.featured
+          ? "relative flex flex-col justify-between bg-surface rounded-[12px] p-6 border-2 border-brand-cyan shadow-genesis-hover transition-all duration-200 hover:-translate-y-0.5"
+          : "flex flex-col justify-between bg-surface rounded-[12px] p-6 border border-hairline transition-all duration-200 hover:-translate-y-0.5 hover:shadow-genesis-hover";
+
+        if (pkg.featured) {
+          const pillWrap = document.createElement("div");
+          pillWrap.className = "absolute -top-3.5 left-5";
+          const pill = document.createElement("span");
+          pill.className = "inline-block px-3 py-1 rounded-full bg-brand-cyan text-white text-[11px] font-bold tracking-wide uppercase";
+          pill.textContent = pkg.badge;
+          pillWrap.appendChild(pill);
+          card.appendChild(pillWrap);
+        }
+
+        const topWrap = document.createElement("div");
+        if (pkg.featured) topWrap.className = "pt-1";
+
+        const badge = document.createElement("span");
+        if (pkg.featured) {
+          badge.className = "inline-block text-[12px] font-semibold px-2.5 py-0.5 rounded-full bg-tint-sky text-brand-navy";
+          badge.textContent = "Paket Utama";
+        } else if (pkg.isFull) {
+          badge.className = "inline-block text-[12px] font-semibold px-2.5 py-0.5 rounded-full bg-tint-lavender text-purple-800";
+          badge.textContent = pkg.badge;
+        } else {
+          badge.className = "inline-block text-[12px] font-semibold px-2.5 py-0.5 rounded-full bg-canvas border border-hairline text-ink-secondary";
+          badge.textContent = pkg.badge;
+        }
+
+        const title = document.createElement("h3");
+        title.className = pkg.featured
+          ? "font-display text-[22px] font-bold text-brand-navy mt-3"
+          : "font-display text-[22px] font-bold text-ink-primary mt-3";
+        title.textContent = pkg.name;
+
+        const summary = document.createElement("p");
+        summary.className = "text-[13.5px] text-ink-secondary mt-1.5 leading-[1.5]";
+        summary.textContent = pkg.summary;
+
+        const divider = document.createElement("div");
+        divider.className = "my-5 border-t border-hairline";
+
+        const list = document.createElement("ul");
+        list.className = pkg.featured
+          ? "space-y-2.5 text-[14px] text-ink-primary font-medium"
+          : "space-y-2.5 text-[14px] text-ink-primary";
+
+        pkg.features.forEach((feat) => {
+          const li = document.createElement("li");
+          const isHighlight = pkg.highlightFeature && feat === pkg.highlightFeature;
+
+          if (isHighlight) {
+            li.className = "flex items-start gap-2 p-2.5 -mx-2 rounded-[8px] bg-tint-mint/85 border border-emerald-200";
+            const star = document.createElement("span");
+            star.className = "text-emerald-700 font-bold";
+            star.textContent = "★";
+            const txt = document.createElement("span");
+            txt.className = "font-semibold text-emerald-950 text-[13.5px] leading-snug";
+            txt.textContent = feat;
+            li.append(star, txt);
+          } else {
+            li.className = "flex items-start gap-2";
+            const check = document.createElement("span");
+            check.className = "text-brand-cyan font-bold";
+            check.textContent = "✓";
+            const txt = document.createElement("span");
+            txt.textContent = feat;
+            li.append(check, txt);
+          }
+          list.appendChild(li);
+        });
+
+        topWrap.append(badge, title, summary, divider, list);
+
+        const btnWrap = document.createElement("div");
+        btnWrap.className = "mt-7 pt-2";
+
+        const btn = document.createElement("a");
+        btn.href = buildWaUrl(`Paket ${pkg.name}`);
+        btn.target = "_blank";
+        btn.rel = "noopener noreferrer";
+        btn.setAttribute("data-wa-cta", "paket");
+        btn.setAttribute("data-paket", `Paket ${pkg.name}`);
+
+        if (pkg.featured) {
+          btn.className = "w-full inline-flex items-center justify-center h-11 px-4 rounded-[8px] bg-brand-cyan hover:bg-brand-cyanHover text-white text-[14px] font-medium transition-all duration-150 hover:-translate-y-[1px] hover:shadow-cyan-glow";
+        } else if (pkg.isFull) {
+          btn.className = "w-full inline-flex items-center justify-center h-11 px-4 rounded-[8px] bg-brand-navy hover:bg-brand-navyDeep text-white text-[14px] font-medium transition-all duration-150 hover:-translate-y-[1px] hover:shadow-navy-glow";
+        } else {
+          btn.className = "w-full inline-flex items-center justify-center h-11 px-4 rounded-[8px] border border-hairline bg-canvas hover:bg-brand-navy hover:text-white hover:border-brand-navy text-ink-primary text-[14px] font-medium transition-all duration-150 hover:-translate-y-[1px]";
+        }
+        btn.textContent = "Konsultasi Gratis";
+
+        btnWrap.appendChild(btn);
+        card.append(topWrap, btnWrap);
+        grid.appendChild(card);
+      });
+    }
+
+    /**
+     * Render Tabel Perbandingan 4 Paket dari GO_DIGITAL_CONFIG.COMPARISON_ROWS (Tanpa Harga)
+     */
+    function renderComparisonTable() {
+      const tbody = document.getElementById("comparison-tbody");
+      if (!tbody) return;
+      tbody.textContent = "";
+
+      GO_DIGITAL_CONFIG.COMPARISON_ROWS.forEach((row) => {
+        const tr = document.createElement("tr");
+        if (row.highlight) tr.className = "bg-tint-mint/35";
+
+        const featureTd = document.createElement("td");
+        featureTd.className = row.highlight
+          ? "py-3.5 px-5 font-semibold text-ink-primary"
+          : "py-3.5 px-5 font-medium text-ink-primary";
+        featureTd.textContent = row.feature;
+        tr.appendChild(featureTd);
+
+        row.values.forEach((val, idx) => {
+          const td = document.createElement("td");
+          const isGrowth = idx === 2;
+          const isCheck = val.startsWith("✓");
+          const isDash = val === "—";
+
+          let cls = "py-3.5 px-4 text-center ";
+          if (isGrowth) cls += "bg-tint-sky/35 ";
+          if (isDash) {
+            cls += "text-ink-muted";
+          } else if (isCheck) {
+            cls += isGrowth ? "font-bold text-brand-navy" : "font-bold text-emerald-700";
+          } else if (isGrowth) {
+            cls += "font-semibold text-brand-navy";
+          } else if (idx === 3) {
+            cls += "font-semibold text-ink-primary";
+          } else {
+            cls += "text-ink-secondary";
+          }
+
+          td.className = cls;
+          td.textContent = val;
+          tr.appendChild(td);
+        });
+
+        tbody.appendChild(tr);
+      });
+    }
+
+    /**
+     * Menampilkan toast notifikasi halus di pojok kanan atas (tanpa alert)
+     * @param {string} text
+     */
+    function showToast(text) {
+      const container = document.getElementById("toast-container");
+      if (!container) return;
+
+      const toast = document.createElement("div");
+      toast.className = "pointer-events-auto bg-hero-navy text-white text-[13px] font-medium px-4 py-3 rounded-[8px] shadow-lg border border-white/15 transition-opacity duration-200";
+      toast.textContent = text;
+      container.appendChild(toast);
+
+      setTimeout(() => {
+        toast.classList.add("opacity-0");
+        setTimeout(() => toast.remove(), 220);
+      }, 2800);
+    }
+
+    document.addEventListener("DOMContentLoaded", () => {
+      try {
+        // 1. Render Layanan, Paket, dan Tabel Perbandingan dari GO_DIGITAL_CONFIG (US-01)
+        renderServices();
+        renderPackages();
+        renderComparisonTable();
+
+        // 2. Pasang link WhatsApp ke seluruh tombol CTA dari satu sumber nomor WA
+        document.querySelectorAll("[data-wa-cta]").forEach((btn) => {
+          const type = btn.getAttribute("data-wa-cta");
+          const paket = type === "paket" ? btn.getAttribute("data-paket") || "" : "";
+          btn.setAttribute("href", buildWaUrl(paket));
+        });
+
+        // 3. Sinkronisasi data kontak resmi dari GO_DIGITAL_CONFIG
+        const setText = (id, val) => {
+          const el = document.getElementById(id);
+          if (el) el.textContent = val;
+        };
+
+        setText("display-wa", GO_DIGITAL_CONFIG.WA_DISPLAY);
+        setText("footer-wa", GO_DIGITAL_CONFIG.WA_DISPLAY);
+        setText("display-email", GO_DIGITAL_CONFIG.EMAIL);
+        setText("footer-email", GO_DIGITAL_CONFIG.EMAIL);
+        setText("display-address", GO_DIGITAL_CONFIG.ADDRESS);
+        setText("footer-address", GO_DIGITAL_CONFIG.ADDRESS);
+        setText("display-hours", GO_DIGITAL_CONFIG.OPERATING_HOURS);
+        setText("footer-hours", GO_DIGITAL_CONFIG.OPERATING_HOURS);
+
+        const emailLink = document.getElementById("contact-email-link");
+        if (emailLink) emailLink.setAttribute("href", `mailto:${GO_DIGITAL_CONFIG.EMAIL}`);
+        const footerEmailLink = document.getElementById("footer-email");
+        if (footerEmailLink) footerEmailLink.setAttribute("href", `mailto:${GO_DIGITAL_CONFIG.EMAIL}`);
+
+        // 4. Pengaturan slot Instagram & TikTok (aktif jika URL diisi, toast jika kosong)
+        function setupSocialLink(linkId, labelId, channelName, url) {
+          const linkEl = document.getElementById(linkId);
+          const labelEl = document.getElementById(labelId);
+          if (!linkEl || !labelEl) return;
+
+          if (url && url.trim() !== "") {
+            linkEl.setAttribute("href", url.trim());
+            linkEl.setAttribute("target", "_blank");
+            linkEl.setAttribute("rel", "noopener noreferrer");
+            labelEl.textContent = "Kunjungi →";
+            labelEl.className = "text-xs font-semibold text-brand-navy";
+          } else {
+            linkEl.setAttribute("href", "#kontak");
+            labelEl.textContent = "Segera Hadir";
+            linkEl.addEventListener("click", (e) => {
+              e.preventDefault();
+              showToast(`Akun ${channelName} ${GO_DIGITAL_CONFIG.BRAND_NAME} segera hadir. Silakan hubungi kami lewat WhatsApp atau Email!`);
+            });
+          }
+        }
+
+        setupSocialLink("social-instagram", "social-instagram-label", "Instagram", GO_DIGITAL_CONFIG.IG_URL);
+        setupSocialLink("social-tiktok", "social-tiktok-label", "TikTok", GO_DIGITAL_CONFIG.TIKTOK_URL);
+
+        // 4. Navigasi Mobile Hamburger Drawer
+        const mobileBtn = document.getElementById("mobile-menu-btn");
+        const mobileMenu = document.getElementById("mobile-menu");
+        const iconHamburger = document.getElementById("icon-hamburger");
+        const iconClose = document.getElementById("icon-close");
+
+        function toggleMobileMenu(forceClose = false) {
+          if (!mobileMenu || !mobileBtn) return;
+          const shouldOpen = forceClose ? false : mobileMenu.classList.contains("hidden");
+          mobileMenu.classList.toggle("hidden", !shouldOpen);
+          mobileBtn.setAttribute("aria-expanded", String(shouldOpen));
+          if (iconHamburger && iconClose) {
+            iconHamburger.classList.toggle("hidden", shouldOpen);
+            iconClose.classList.toggle("hidden", !shouldOpen);
+          }
+        }
+
+        if (mobileBtn) mobileBtn.addEventListener("click", () => toggleMobileMenu());
+        document.querySelectorAll(".mobile-nav-link").forEach((link) => {
+          link.addEventListener("click", () => toggleMobileMenu(true));
+        });
+
+        // 5. FAQ Accordion Interaktif
+        const faqItems = document.querySelectorAll(".faq-item");
+        faqItems.forEach((item) => {
+          const trigger = item.querySelector(".faq-trigger");
+          const content = item.querySelector(".faq-content");
+          const icon = item.querySelector(".faq-icon");
+          if (!trigger || !content) return;
+
+          trigger.addEventListener("click", () => {
+            const isOpen = trigger.getAttribute("aria-expanded") === "true";
+
+            faqItems.forEach((other) => {
+              const oTrigger = other.querySelector(".faq-trigger");
+              const oContent = other.querySelector(".faq-content");
+              const oIcon = other.querySelector(".faq-icon");
+              if (oTrigger && oContent) {
+                oTrigger.setAttribute("aria-expanded", "false");
+                oContent.classList.add("hidden");
+                if (oIcon) oIcon.textContent = "+";
+              }
+            });
+
+            if (!isOpen) {
+              trigger.setAttribute("aria-expanded", "true");
+              content.classList.remove("hidden");
+              if (icon) icon.textContent = "−";
+            }
+          });
+        });
+
+        // 6. Validasi Form "Gratis Untuk Pendaftaran" -> Redirect WhatsApp
+        const form = document.getElementById("contact-form");
+        const feedback = document.getElementById("form-feedback");
+
+        function setFormFeedback(type, msg) {
+          if (!feedback) return;
+          feedback.className = "mt-4 rounded-[8px] px-4 py-3 text-[13.5px] font-medium border";
+          if (type === "error") {
+            feedback.classList.add("bg-tint-rose", "text-rose-800", "border-rose-200");
+          } else {
+            feedback.classList.add("bg-tint-mint", "text-emerald-900", "border-emerald-200");
+          }
+          feedback.textContent = msg;
+        }
+
+        if (form) {
+          form.addEventListener("submit", (e) => {
+            e.preventDefault();
+            const nama = document.getElementById("input-nama")?.value.trim() || "";
+            const wa = document.getElementById("input-wa")?.value.trim() || "";
+            const usaha = document.getElementById("input-usaha")?.value.trim() || "";
+            const lokasi = document.getElementById("input-lokasi")?.value.trim() || "";
+            const paket = document.getElementById("input-paket")?.value || "";
+            const catatan = document.getElementById("input-catatan")?.value.trim() || "";
+
+            if (!nama || !wa || !usaha || !lokasi) {
+              setFormFeedback("error", "Mohon lengkapi Nama Lengkap, Nomor WhatsApp, Jenis Usaha, dan Lokasi / Kota terlebih dahulu.");
+              return;
+            }
+
+            if (wa.replace(/\D/g, "").length < 9) {
+              setFormFeedback("error", "Format nomor WhatsApp tampak kurang lengkap. Mohon periksa kembali.");
+              return;
+            }
+
+            const lines = [
+              "Halo Go Digital, saya mau konsultasi gratis.",
+              `Nama: ${nama}`,
+              `No. WA: ${wa}`,
+              `Usaha: ${usaha}`,
+              `Lokasi: ${lokasi}`,
+              `Paket diminati: ${paket}`,
+            ];
+            if (catatan) {
+              lines.push(`Catatan: ${catatan}`);
+            }
+
+            const waUrl = `https://wa.me/${GO_DIGITAL_CONFIG.WA_NUMBER}?text=${encodeURIComponent(lines.join("\n"))}`;
+            setFormFeedback("success", "Pendaftaran berhasil diproses! Membuka WhatsApp Go Digital...");
+            window.open(waUrl, "_blank", "noopener,noreferrer");
+            form.reset();
+          });
+        }
+      } catch (_err) {
+        // Kegagalan inisialisasi ditangani secara senyap tanpa membocorkan detail teknis
+      }
+    });
+  </script>
+</body>
+</html>
